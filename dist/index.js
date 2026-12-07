@@ -41060,6 +41060,39 @@ var agentregistry_v1;
                 return (0, googleapis_common_1.createAPIRequest)(parameters);
             }
         }
+        getSkillEncryptionSpec(paramsOrCallback, optionsOrCallback, callback) {
+            let params = (paramsOrCallback ||
+                {});
+            let options = (optionsOrCallback || {});
+            if (typeof paramsOrCallback === 'function') {
+                callback = paramsOrCallback;
+                params =
+                    {};
+                options = {};
+            }
+            if (typeof optionsOrCallback === 'function') {
+                callback = optionsOrCallback;
+                options = {};
+            }
+            const rootUrl = options.rootUrl || 'https://agentregistry.googleapis.com/';
+            const parameters = {
+                options: Object.assign({
+                    url: (rootUrl + '/v1/{+name}').replace(/([^:]\/)\/+/g, '$1'),
+                    method: 'GET',
+                    apiVersion: '',
+                }, options),
+                params,
+                requiredParams: ['name'],
+                pathParams: ['name'],
+                context: this.context,
+            };
+            if (callback) {
+                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
+            }
+            else {
+                return (0, googleapis_common_1.createAPIRequest)(parameters);
+            }
+        }
         list(paramsOrCallback, optionsOrCallback, callback) {
             let params = (paramsOrCallback ||
                 {});
@@ -41078,6 +41111,39 @@ var agentregistry_v1;
                 options: Object.assign({
                     url: (rootUrl + '/v1/{+name}/locations').replace(/([^:]\/)\/+/g, '$1'),
                     method: 'GET',
+                    apiVersion: '',
+                }, options),
+                params,
+                requiredParams: ['name'],
+                pathParams: ['name'],
+                context: this.context,
+            };
+            if (callback) {
+                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
+            }
+            else {
+                return (0, googleapis_common_1.createAPIRequest)(parameters);
+            }
+        }
+        updateSkillEncryptionSpec(paramsOrCallback, optionsOrCallback, callback) {
+            let params = (paramsOrCallback ||
+                {});
+            let options = (optionsOrCallback || {});
+            if (typeof paramsOrCallback === 'function') {
+                callback = paramsOrCallback;
+                params =
+                    {};
+                options = {};
+            }
+            if (typeof optionsOrCallback === 'function') {
+                callback = optionsOrCallback;
+                options = {};
+            }
+            const rootUrl = options.rootUrl || 'https://agentregistry.googleapis.com/';
+            const parameters = {
+                options: Object.assign({
+                    url: (rootUrl + '/v1/{+name}').replace(/([^:]\/)\/+/g, '$1'),
+                    method: 'PATCH',
                     apiVersion: '',
                 }, options),
                 params,
@@ -42966,6 +43032,39 @@ var agentregistry_v1alpha;
                 return (0, googleapis_common_1.createAPIRequest)(parameters);
             }
         }
+        getSkillEncryptionSpec(paramsOrCallback, optionsOrCallback, callback) {
+            let params = (paramsOrCallback ||
+                {});
+            let options = (optionsOrCallback || {});
+            if (typeof paramsOrCallback === 'function') {
+                callback = paramsOrCallback;
+                params =
+                    {};
+                options = {};
+            }
+            if (typeof optionsOrCallback === 'function') {
+                callback = optionsOrCallback;
+                options = {};
+            }
+            const rootUrl = options.rootUrl || 'https://agentregistry.googleapis.com/';
+            const parameters = {
+                options: Object.assign({
+                    url: (rootUrl + '/v1alpha/{+name}').replace(/([^:]\/)\/+/g, '$1'),
+                    method: 'GET',
+                    apiVersion: '',
+                }, options),
+                params,
+                requiredParams: ['name'],
+                pathParams: ['name'],
+                context: this.context,
+            };
+            if (callback) {
+                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
+            }
+            else {
+                return (0, googleapis_common_1.createAPIRequest)(parameters);
+            }
+        }
         list(paramsOrCallback, optionsOrCallback, callback) {
             let params = (paramsOrCallback ||
                 {});
@@ -42984,6 +43083,39 @@ var agentregistry_v1alpha;
                 options: Object.assign({
                     url: (rootUrl + '/v1alpha/{+name}/locations').replace(/([^:]\/)\/+/g, '$1'),
                     method: 'GET',
+                    apiVersion: '',
+                }, options),
+                params,
+                requiredParams: ['name'],
+                pathParams: ['name'],
+                context: this.context,
+            };
+            if (callback) {
+                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
+            }
+            else {
+                return (0, googleapis_common_1.createAPIRequest)(parameters);
+            }
+        }
+        updateSkillEncryptionSpec(paramsOrCallback, optionsOrCallback, callback) {
+            let params = (paramsOrCallback ||
+                {});
+            let options = (optionsOrCallback || {});
+            if (typeof paramsOrCallback === 'function') {
+                callback = paramsOrCallback;
+                params =
+                    {};
+                options = {};
+            }
+            if (typeof optionsOrCallback === 'function') {
+                callback = optionsOrCallback;
+                options = {};
+            }
+            const rootUrl = options.rootUrl || 'https://agentregistry.googleapis.com/';
+            const parameters = {
+                options: Object.assign({
+                    url: (rootUrl + '/v1alpha/{+name}').replace(/([^:]\/)\/+/g, '$1'),
+                    method: 'PATCH',
                     apiVersion: '',
                 }, options),
                 params,
@@ -137158,6 +137290,40 @@ var androidpublisher_v3;
         constructor(context) {
             this.context = context;
         }
+        activateoffertargeting(paramsOrCallback, optionsOrCallback, callback) {
+            let params = (paramsOrCallback ||
+                {});
+            let options = (optionsOrCallback || {});
+            if (typeof paramsOrCallback === 'function') {
+                callback = paramsOrCallback;
+                params =
+                    {};
+                options = {};
+            }
+            if (typeof optionsOrCallback === 'function') {
+                callback = optionsOrCallback;
+                options = {};
+            }
+            const rootUrl = options.rootUrl || 'https://androidpublisher.googleapis.com/';
+            const parameters = {
+                options: Object.assign({
+                    url: (rootUrl +
+                        '/androidpublisher/v3/applications/{packageName}/purchases/subscriptionsv2/tokens/{purchaseToken}:activateOfferTargeting').replace(/([^:]\/)\/+/g, '$1'),
+                    method: 'POST',
+                    apiVersion: '',
+                }, options),
+                params,
+                requiredParams: ['packageName', 'purchaseToken'],
+                pathParams: ['packageName', 'purchaseToken'],
+                context: this.context,
+            };
+            if (callback) {
+                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
+            }
+            else {
+                return (0, googleapis_common_1.createAPIRequest)(parameters);
+            }
+        }
         cancel(paramsOrCallback, optionsOrCallback, callback) {
             let params = (paramsOrCallback ||
                 {});
@@ -137182,6 +137348,74 @@ var androidpublisher_v3;
                 params,
                 requiredParams: ['packageName', 'token'],
                 pathParams: ['packageName', 'token'],
+                context: this.context,
+            };
+            if (callback) {
+                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
+            }
+            else {
+                return (0, googleapis_common_1.createAPIRequest)(parameters);
+            }
+        }
+        cancelplantransition(paramsOrCallback, optionsOrCallback, callback) {
+            let params = (paramsOrCallback ||
+                {});
+            let options = (optionsOrCallback || {});
+            if (typeof paramsOrCallback === 'function') {
+                callback = paramsOrCallback;
+                params =
+                    {};
+                options = {};
+            }
+            if (typeof optionsOrCallback === 'function') {
+                callback = optionsOrCallback;
+                options = {};
+            }
+            const rootUrl = options.rootUrl || 'https://androidpublisher.googleapis.com/';
+            const parameters = {
+                options: Object.assign({
+                    url: (rootUrl +
+                        '/androidpublisher/v3/applications/{packageName}/purchases/subscriptionsv2/tokens/{token}:cancelPlanTransition').replace(/([^:]\/)\/+/g, '$1'),
+                    method: 'POST',
+                    apiVersion: '',
+                }, options),
+                params,
+                requiredParams: ['packageName', 'token'],
+                pathParams: ['packageName', 'token'],
+                context: this.context,
+            };
+            if (callback) {
+                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
+            }
+            else {
+                return (0, googleapis_common_1.createAPIRequest)(parameters);
+            }
+        }
+        deactivateoffertargeting(paramsOrCallback, optionsOrCallback, callback) {
+            let params = (paramsOrCallback ||
+                {});
+            let options = (optionsOrCallback || {});
+            if (typeof paramsOrCallback === 'function') {
+                callback = paramsOrCallback;
+                params =
+                    {};
+                options = {};
+            }
+            if (typeof optionsOrCallback === 'function') {
+                callback = optionsOrCallback;
+                options = {};
+            }
+            const rootUrl = options.rootUrl || 'https://androidpublisher.googleapis.com/';
+            const parameters = {
+                options: Object.assign({
+                    url: (rootUrl +
+                        '/androidpublisher/v3/applications/{packageName}/purchases/subscriptionsv2/tokens/{purchaseToken}:deactivateOfferTargeting').replace(/([^:]\/)\/+/g, '$1'),
+                    method: 'POST',
+                    apiVersion: '',
+                }, options),
+                params,
+                requiredParams: ['packageName', 'purchaseToken'],
+                pathParams: ['packageName', 'purchaseToken'],
                 context: this.context,
             };
             if (callback) {
@@ -137275,6 +137509,40 @@ var androidpublisher_v3;
                 options: Object.assign({
                     url: (rootUrl +
                         '/androidpublisher/v3/applications/{packageName}/purchases/subscriptionsv2/tokens/{token}:revoke').replace(/([^:]\/)\/+/g, '$1'),
+                    method: 'POST',
+                    apiVersion: '',
+                }, options),
+                params,
+                requiredParams: ['packageName', 'token'],
+                pathParams: ['packageName', 'token'],
+                context: this.context,
+            };
+            if (callback) {
+                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
+            }
+            else {
+                return (0, googleapis_common_1.createAPIRequest)(parameters);
+            }
+        }
+        scheduleplantransition(paramsOrCallback, optionsOrCallback, callback) {
+            let params = (paramsOrCallback ||
+                {});
+            let options = (optionsOrCallback || {});
+            if (typeof paramsOrCallback === 'function') {
+                callback = paramsOrCallback;
+                params =
+                    {};
+                options = {};
+            }
+            if (typeof optionsOrCallback === 'function') {
+                callback = optionsOrCallback;
+                options = {};
+            }
+            const rootUrl = options.rootUrl || 'https://androidpublisher.googleapis.com/';
+            const parameters = {
+                options: Object.assign({
+                    url: (rootUrl +
+                        '/androidpublisher/v3/applications/{packageName}/purchases/subscriptionsv2/tokens/{token}:schedulePlanTransition').replace(/([^:]\/)\/+/g, '$1'),
                     method: 'POST',
                     apiVersion: '',
                 }, options),
@@ -211550,6 +211818,39 @@ var chat_v1;
                 return (0, googleapis_common_1.createAPIRequest)(parameters);
             }
         }
+        updateThreadReadState(paramsOrCallback, optionsOrCallback, callback) {
+            let params = (paramsOrCallback ||
+                {});
+            let options = (optionsOrCallback || {});
+            if (typeof paramsOrCallback === 'function') {
+                callback = paramsOrCallback;
+                params =
+                    {};
+                options = {};
+            }
+            if (typeof optionsOrCallback === 'function') {
+                callback = optionsOrCallback;
+                options = {};
+            }
+            const rootUrl = options.rootUrl || 'https://chat.googleapis.com/';
+            const parameters = {
+                options: Object.assign({
+                    url: (rootUrl + '/v1/{+name}').replace(/([^:]\/)\/+/g, '$1'),
+                    method: 'PATCH',
+                    apiVersion: '',
+                }, options),
+                params,
+                requiredParams: ['name'],
+                pathParams: ['name'],
+                context: this.context,
+            };
+            if (callback) {
+                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
+            }
+            else {
+                return (0, googleapis_common_1.createAPIRequest)(parameters);
+            }
+        }
     }
     chat_v1.Resource$Users$Spaces$Threads = Resource$Users$Spaces$Threads;
 })(chat_v1 || (exports.chat_v1 = chat_v1 = {}));
@@ -212321,6 +212622,38 @@ var chromemanagement_v1;
             this.telemetry = new Resource$Customers$Telemetry(this.context);
             this.thirdPartyProfileUsers =
                 new Resource$Customers$Thirdpartyprofileusers(this.context);
+        }
+        getSubscriptionInfo(paramsOrCallback, optionsOrCallback, callback) {
+            let params = (paramsOrCallback ||
+                {});
+            let options = (optionsOrCallback || {});
+            if (typeof paramsOrCallback === 'function') {
+                callback = paramsOrCallback;
+                params = {};
+                options = {};
+            }
+            if (typeof optionsOrCallback === 'function') {
+                callback = optionsOrCallback;
+                options = {};
+            }
+            const rootUrl = options.rootUrl || 'https://chromemanagement.googleapis.com/';
+            const parameters = {
+                options: Object.assign({
+                    url: (rootUrl + '/v1/{+name}').replace(/([^:]\/)\/+/g, '$1'),
+                    method: 'GET',
+                    apiVersion: '',
+                }, options),
+                params,
+                requiredParams: ['name'],
+                pathParams: ['name'],
+                context: this.context,
+            };
+            if (callback) {
+                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
+            }
+            else {
+                return (0, googleapis_common_1.createAPIRequest)(parameters);
+            }
         }
     }
     chromemanagement_v1.Resource$Customers = Resource$Customers;
@@ -453834,6 +454167,39 @@ var dataform_v1;
                 return (0, googleapis_common_1.createAPIRequest)(parameters);
             }
         }
+        createLongRunning(paramsOrCallback, optionsOrCallback, callback) {
+            let params = (paramsOrCallback ||
+                {});
+            let options = (optionsOrCallback || {});
+            if (typeof paramsOrCallback === 'function') {
+                callback = paramsOrCallback;
+                params =
+                    {};
+                options = {};
+            }
+            if (typeof optionsOrCallback === 'function') {
+                callback = optionsOrCallback;
+                options = {};
+            }
+            const rootUrl = options.rootUrl || 'https://dataform.googleapis.com/';
+            const parameters = {
+                options: Object.assign({
+                    url: (rootUrl + '/v1/{+parent}/workspaces:createLongRunning').replace(/([^:]\/)\/+/g, '$1'),
+                    method: 'POST',
+                    apiVersion: '',
+                }, options),
+                params,
+                requiredParams: ['parent'],
+                pathParams: ['parent'],
+                context: this.context,
+            };
+            if (callback) {
+                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
+            }
+            else {
+                return (0, googleapis_common_1.createAPIRequest)(parameters);
+            }
+        }
         delete(paramsOrCallback, optionsOrCallback, callback) {
             let params = (paramsOrCallback ||
                 {});
@@ -546308,14 +546674,13 @@ var discoveryengine_v1;
             const rootUrl = options.rootUrl || 'https://discoveryengine.googleapis.com/';
             const parameters = {
                 options: Object.assign({
-                    url: (rootUrl +
-                        '/v1/projects/{projectsId}/locations/{locationsId}/collections/{collectionsId}/dataConnector/mcp').replace(/([^:]\/)\/+/g, '$1'),
+                    url: (rootUrl + '/v1/{+name}/mcp').replace(/([^:]\/)\/+/g, '$1'),
                     method: 'DELETE',
                     apiVersion: '',
                 }, options),
                 params,
-                requiredParams: ['projectsId', 'locationsId', 'collectionsId'],
-                pathParams: ['collectionsId', 'locationsId', 'projectsId'],
+                requiredParams: ['name'],
+                pathParams: ['name'],
                 context: this.context,
             };
             if (callback) {
@@ -557095,14 +557460,13 @@ var discoveryengine_v1alpha;
             const rootUrl = options.rootUrl || 'https://discoveryengine.googleapis.com/';
             const parameters = {
                 options: Object.assign({
-                    url: (rootUrl +
-                        '/v1alpha/projects/{projectsId}/locations/{locationsId}/collections/{collectionsId}/dataConnector/mcp').replace(/([^:]\/)\/+/g, '$1'),
+                    url: (rootUrl + '/v1alpha/{+name}/mcp').replace(/([^:]\/)\/+/g, '$1'),
                     method: 'DELETE',
                     apiVersion: '',
                 }, options),
                 params,
-                requiredParams: ['projectsId', 'locationsId', 'collectionsId'],
-                pathParams: ['collectionsId', 'locationsId', 'projectsId'],
+                requiredParams: ['name'],
+                pathParams: ['name'],
                 context: this.context,
             };
             if (callback) {
@@ -561939,6 +562303,39 @@ var discoveryengine_v1alpha;
                 return (0, googleapis_common_1.createAPIRequest)(parameters);
             }
         }
+        transferAgentOwner(paramsOrCallback, optionsOrCallback, callback) {
+            let params = (paramsOrCallback ||
+                {});
+            let options = (optionsOrCallback || {});
+            if (typeof paramsOrCallback === 'function') {
+                callback = paramsOrCallback;
+                params =
+                    {};
+                options = {};
+            }
+            if (typeof optionsOrCallback === 'function') {
+                callback = optionsOrCallback;
+                options = {};
+            }
+            const rootUrl = options.rootUrl || 'https://discoveryengine.googleapis.com/';
+            const parameters = {
+                options: Object.assign({
+                    url: (rootUrl + '/v1alpha/{+name}:transferAgentOwner').replace(/([^:]\/)\/+/g, '$1'),
+                    method: 'POST',
+                    apiVersion: '',
+                }, options),
+                params,
+                requiredParams: ['name'],
+                pathParams: ['name'],
+                context: this.context,
+            };
+            if (callback) {
+                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
+            }
+            else {
+                return (0, googleapis_common_1.createAPIRequest)(parameters);
+            }
+        }
     }
     discoveryengine_v1alpha.Resource$Projects$Locations$Collections$Engines$Assistants$Agents = Resource$Projects$Locations$Collections$Engines$Assistants$Agents;
     class Resource$Projects$Locations$Collections$Engines$Assistants$Agents$Files {
@@ -563226,6 +563623,39 @@ var discoveryengine_v1alpha;
                 params,
                 requiredParams: ['name'],
                 pathParams: ['name'],
+                context: this.context,
+            };
+            if (callback) {
+                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
+            }
+            else {
+                return (0, googleapis_common_1.createAPIRequest)(parameters);
+            }
+        }
+        validateUserAuthorization(paramsOrCallback, optionsOrCallback, callback) {
+            let params = (paramsOrCallback ||
+                {});
+            let options = (optionsOrCallback || {});
+            if (typeof paramsOrCallback === 'function') {
+                callback = paramsOrCallback;
+                params =
+                    {};
+                options = {};
+            }
+            if (typeof optionsOrCallback === 'function') {
+                callback = optionsOrCallback;
+                options = {};
+            }
+            const rootUrl = options.rootUrl || 'https://discoveryengine.googleapis.com/';
+            const parameters = {
+                options: Object.assign({
+                    url: (rootUrl + '/v1alpha/{+session}:validateUserAuthorization').replace(/([^:]\/)\/+/g, '$1'),
+                    method: 'POST',
+                    apiVersion: '',
+                }, options),
+                params,
+                requiredParams: ['session'],
+                pathParams: ['session'],
                 context: this.context,
             };
             if (callback) {
@@ -568962,18 +569392,12 @@ var discoveryengine_v1alpha;
         context;
         licenseConfigsUsageStats;
         operations;
-        userAvailabilities;
-        userAvailability;
         userLicenses;
         constructor(context) {
             this.context = context;
             this.licenseConfigsUsageStats =
                 new Resource$Projects$Locations$Userstores$Licenseconfigsusagestats(this.context);
             this.operations = new Resource$Projects$Locations$Userstores$Operations(this.context);
-            this.userAvailabilities =
-                new Resource$Projects$Locations$Userstores$Useravailabilities(this.context);
-            this.userAvailability =
-                new Resource$Projects$Locations$Userstores$Useravailability(this.context);
             this.userLicenses =
                 new Resource$Projects$Locations$Userstores$Userlicenses(this.context);
         }
@@ -569189,119 +569613,6 @@ var discoveryengine_v1alpha;
         }
     }
     discoveryengine_v1alpha.Resource$Projects$Locations$Userstores$Operations = Resource$Projects$Locations$Userstores$Operations;
-    class Resource$Projects$Locations$Userstores$Useravailabilities {
-        context;
-        constructor(context) {
-            this.context = context;
-        }
-        batchUpdate(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params =
-                    {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://discoveryengine.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v1alpha/{+parent}/userAvailabilities:batchUpdate').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['parent'],
-                pathParams: ['parent'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        list(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params =
-                    {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://discoveryengine.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v1alpha/{+parent}/userAvailabilities').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'GET',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['parent'],
-                pathParams: ['parent'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-    }
-    discoveryengine_v1alpha.Resource$Projects$Locations$Userstores$Useravailabilities = Resource$Projects$Locations$Userstores$Useravailabilities;
-    class Resource$Projects$Locations$Userstores$Useravailability {
-        context;
-        constructor(context) {
-            this.context = context;
-        }
-        update(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params =
-                    {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://discoveryengine.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v1alpha/{+parent}/userAvailability:update').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['parent'],
-                pathParams: ['parent'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-    }
-    discoveryengine_v1alpha.Resource$Projects$Locations$Userstores$Useravailability = Resource$Projects$Locations$Userstores$Useravailability;
     class Resource$Projects$Locations$Userstores$Userlicenses {
         context;
         constructor(context) {
@@ -633523,11 +633834,13 @@ var file_v1;
         backups;
         instances;
         operations;
+        volumePools;
         constructor(context) {
             this.context = context;
             this.backups = new Resource$Projects$Locations$Backups(this.context);
             this.instances = new Resource$Projects$Locations$Instances(this.context);
             this.operations = new Resource$Projects$Locations$Operations(this.context);
+            this.volumePools = new Resource$Projects$Locations$Volumepools(this.context);
         }
         get(paramsOrCallback, optionsOrCallback, callback) {
             let params = (paramsOrCallback ||
@@ -634401,6 +634714,413 @@ var file_v1;
         }
     }
     file_v1.Resource$Projects$Locations$Operations = Resource$Projects$Locations$Operations;
+    class Resource$Projects$Locations$Volumepools {
+        context;
+        volumes;
+        constructor(context) {
+            this.context = context;
+            this.volumes = new Resource$Projects$Locations$Volumepools$Volumes(this.context);
+        }
+        create(paramsOrCallback, optionsOrCallback, callback) {
+            let params = (paramsOrCallback ||
+                {});
+            let options = (optionsOrCallback || {});
+            if (typeof paramsOrCallback === 'function') {
+                callback = paramsOrCallback;
+                params = {};
+                options = {};
+            }
+            if (typeof optionsOrCallback === 'function') {
+                callback = optionsOrCallback;
+                options = {};
+            }
+            const rootUrl = options.rootUrl || 'https://file.googleapis.com/';
+            const parameters = {
+                options: Object.assign({
+                    url: (rootUrl + '/v1/{+parent}/volumePools').replace(/([^:]\/)\/+/g, '$1'),
+                    method: 'POST',
+                    apiVersion: '',
+                }, options),
+                params,
+                requiredParams: ['parent'],
+                pathParams: ['parent'],
+                context: this.context,
+            };
+            if (callback) {
+                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
+            }
+            else {
+                return (0, googleapis_common_1.createAPIRequest)(parameters);
+            }
+        }
+        delete(paramsOrCallback, optionsOrCallback, callback) {
+            let params = (paramsOrCallback ||
+                {});
+            let options = (optionsOrCallback || {});
+            if (typeof paramsOrCallback === 'function') {
+                callback = paramsOrCallback;
+                params = {};
+                options = {};
+            }
+            if (typeof optionsOrCallback === 'function') {
+                callback = optionsOrCallback;
+                options = {};
+            }
+            const rootUrl = options.rootUrl || 'https://file.googleapis.com/';
+            const parameters = {
+                options: Object.assign({
+                    url: (rootUrl + '/v1/{+name}').replace(/([^:]\/)\/+/g, '$1'),
+                    method: 'DELETE',
+                    apiVersion: '',
+                }, options),
+                params,
+                requiredParams: ['name'],
+                pathParams: ['name'],
+                context: this.context,
+            };
+            if (callback) {
+                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
+            }
+            else {
+                return (0, googleapis_common_1.createAPIRequest)(parameters);
+            }
+        }
+        get(paramsOrCallback, optionsOrCallback, callback) {
+            let params = (paramsOrCallback ||
+                {});
+            let options = (optionsOrCallback || {});
+            if (typeof paramsOrCallback === 'function') {
+                callback = paramsOrCallback;
+                params = {};
+                options = {};
+            }
+            if (typeof optionsOrCallback === 'function') {
+                callback = optionsOrCallback;
+                options = {};
+            }
+            const rootUrl = options.rootUrl || 'https://file.googleapis.com/';
+            const parameters = {
+                options: Object.assign({
+                    url: (rootUrl + '/v1/{+name}').replace(/([^:]\/)\/+/g, '$1'),
+                    method: 'GET',
+                    apiVersion: '',
+                }, options),
+                params,
+                requiredParams: ['name'],
+                pathParams: ['name'],
+                context: this.context,
+            };
+            if (callback) {
+                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
+            }
+            else {
+                return (0, googleapis_common_1.createAPIRequest)(parameters);
+            }
+        }
+        list(paramsOrCallback, optionsOrCallback, callback) {
+            let params = (paramsOrCallback ||
+                {});
+            let options = (optionsOrCallback || {});
+            if (typeof paramsOrCallback === 'function') {
+                callback = paramsOrCallback;
+                params = {};
+                options = {};
+            }
+            if (typeof optionsOrCallback === 'function') {
+                callback = optionsOrCallback;
+                options = {};
+            }
+            const rootUrl = options.rootUrl || 'https://file.googleapis.com/';
+            const parameters = {
+                options: Object.assign({
+                    url: (rootUrl + '/v1/{+parent}/volumePools').replace(/([^:]\/)\/+/g, '$1'),
+                    method: 'GET',
+                    apiVersion: '',
+                }, options),
+                params,
+                requiredParams: ['parent'],
+                pathParams: ['parent'],
+                context: this.context,
+            };
+            if (callback) {
+                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
+            }
+            else {
+                return (0, googleapis_common_1.createAPIRequest)(parameters);
+            }
+        }
+        patch(paramsOrCallback, optionsOrCallback, callback) {
+            let params = (paramsOrCallback ||
+                {});
+            let options = (optionsOrCallback || {});
+            if (typeof paramsOrCallback === 'function') {
+                callback = paramsOrCallback;
+                params = {};
+                options = {};
+            }
+            if (typeof optionsOrCallback === 'function') {
+                callback = optionsOrCallback;
+                options = {};
+            }
+            const rootUrl = options.rootUrl || 'https://file.googleapis.com/';
+            const parameters = {
+                options: Object.assign({
+                    url: (rootUrl + '/v1/{+name}').replace(/([^:]\/)\/+/g, '$1'),
+                    method: 'PATCH',
+                    apiVersion: '',
+                }, options),
+                params,
+                requiredParams: ['name'],
+                pathParams: ['name'],
+                context: this.context,
+            };
+            if (callback) {
+                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
+            }
+            else {
+                return (0, googleapis_common_1.createAPIRequest)(parameters);
+            }
+        }
+    }
+    file_v1.Resource$Projects$Locations$Volumepools = Resource$Projects$Locations$Volumepools;
+    class Resource$Projects$Locations$Volumepools$Volumes {
+        context;
+        constructor(context) {
+            this.context = context;
+        }
+        create(paramsOrCallback, optionsOrCallback, callback) {
+            let params = (paramsOrCallback ||
+                {});
+            let options = (optionsOrCallback || {});
+            if (typeof paramsOrCallback === 'function') {
+                callback = paramsOrCallback;
+                params =
+                    {};
+                options = {};
+            }
+            if (typeof optionsOrCallback === 'function') {
+                callback = optionsOrCallback;
+                options = {};
+            }
+            const rootUrl = options.rootUrl || 'https://file.googleapis.com/';
+            const parameters = {
+                options: Object.assign({
+                    url: (rootUrl + '/v1/{+parent}/volumes').replace(/([^:]\/)\/+/g, '$1'),
+                    method: 'POST',
+                    apiVersion: '',
+                }, options),
+                params,
+                requiredParams: ['parent'],
+                pathParams: ['parent'],
+                context: this.context,
+            };
+            if (callback) {
+                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
+            }
+            else {
+                return (0, googleapis_common_1.createAPIRequest)(parameters);
+            }
+        }
+        createFromSource(paramsOrCallback, optionsOrCallback, callback) {
+            let params = (paramsOrCallback ||
+                {});
+            let options = (optionsOrCallback || {});
+            if (typeof paramsOrCallback === 'function') {
+                callback = paramsOrCallback;
+                params =
+                    {};
+                options = {};
+            }
+            if (typeof optionsOrCallback === 'function') {
+                callback = optionsOrCallback;
+                options = {};
+            }
+            const rootUrl = options.rootUrl || 'https://file.googleapis.com/';
+            const parameters = {
+                options: Object.assign({
+                    url: (rootUrl + '/v1/{+parent}/volumes:createFromSource').replace(/([^:]\/)\/+/g, '$1'),
+                    method: 'POST',
+                    apiVersion: '',
+                }, options),
+                params,
+                requiredParams: ['parent'],
+                pathParams: ['parent'],
+                context: this.context,
+            };
+            if (callback) {
+                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
+            }
+            else {
+                return (0, googleapis_common_1.createAPIRequest)(parameters);
+            }
+        }
+        delete(paramsOrCallback, optionsOrCallback, callback) {
+            let params = (paramsOrCallback ||
+                {});
+            let options = (optionsOrCallback || {});
+            if (typeof paramsOrCallback === 'function') {
+                callback = paramsOrCallback;
+                params =
+                    {};
+                options = {};
+            }
+            if (typeof optionsOrCallback === 'function') {
+                callback = optionsOrCallback;
+                options = {};
+            }
+            const rootUrl = options.rootUrl || 'https://file.googleapis.com/';
+            const parameters = {
+                options: Object.assign({
+                    url: (rootUrl + '/v1/{+name}').replace(/([^:]\/)\/+/g, '$1'),
+                    method: 'DELETE',
+                    apiVersion: '',
+                }, options),
+                params,
+                requiredParams: ['name'],
+                pathParams: ['name'],
+                context: this.context,
+            };
+            if (callback) {
+                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
+            }
+            else {
+                return (0, googleapis_common_1.createAPIRequest)(parameters);
+            }
+        }
+        get(paramsOrCallback, optionsOrCallback, callback) {
+            let params = (paramsOrCallback ||
+                {});
+            let options = (optionsOrCallback || {});
+            if (typeof paramsOrCallback === 'function') {
+                callback = paramsOrCallback;
+                params =
+                    {};
+                options = {};
+            }
+            if (typeof optionsOrCallback === 'function') {
+                callback = optionsOrCallback;
+                options = {};
+            }
+            const rootUrl = options.rootUrl || 'https://file.googleapis.com/';
+            const parameters = {
+                options: Object.assign({
+                    url: (rootUrl + '/v1/{+name}').replace(/([^:]\/)\/+/g, '$1'),
+                    method: 'GET',
+                    apiVersion: '',
+                }, options),
+                params,
+                requiredParams: ['name'],
+                pathParams: ['name'],
+                context: this.context,
+            };
+            if (callback) {
+                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
+            }
+            else {
+                return (0, googleapis_common_1.createAPIRequest)(parameters);
+            }
+        }
+        list(paramsOrCallback, optionsOrCallback, callback) {
+            let params = (paramsOrCallback ||
+                {});
+            let options = (optionsOrCallback || {});
+            if (typeof paramsOrCallback === 'function') {
+                callback = paramsOrCallback;
+                params =
+                    {};
+                options = {};
+            }
+            if (typeof optionsOrCallback === 'function') {
+                callback = optionsOrCallback;
+                options = {};
+            }
+            const rootUrl = options.rootUrl || 'https://file.googleapis.com/';
+            const parameters = {
+                options: Object.assign({
+                    url: (rootUrl + '/v1/{+parent}/volumes').replace(/([^:]\/)\/+/g, '$1'),
+                    method: 'GET',
+                    apiVersion: '',
+                }, options),
+                params,
+                requiredParams: ['parent'],
+                pathParams: ['parent'],
+                context: this.context,
+            };
+            if (callback) {
+                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
+            }
+            else {
+                return (0, googleapis_common_1.createAPIRequest)(parameters);
+            }
+        }
+        patch(paramsOrCallback, optionsOrCallback, callback) {
+            let params = (paramsOrCallback ||
+                {});
+            let options = (optionsOrCallback || {});
+            if (typeof paramsOrCallback === 'function') {
+                callback = paramsOrCallback;
+                params =
+                    {};
+                options = {};
+            }
+            if (typeof optionsOrCallback === 'function') {
+                callback = optionsOrCallback;
+                options = {};
+            }
+            const rootUrl = options.rootUrl || 'https://file.googleapis.com/';
+            const parameters = {
+                options: Object.assign({
+                    url: (rootUrl + '/v1/{+name}').replace(/([^:]\/)\/+/g, '$1'),
+                    method: 'PATCH',
+                    apiVersion: '',
+                }, options),
+                params,
+                requiredParams: ['name'],
+                pathParams: ['name'],
+                context: this.context,
+            };
+            if (callback) {
+                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
+            }
+            else {
+                return (0, googleapis_common_1.createAPIRequest)(parameters);
+            }
+        }
+        unfreeze(paramsOrCallback, optionsOrCallback, callback) {
+            let params = (paramsOrCallback ||
+                {});
+            let options = (optionsOrCallback || {});
+            if (typeof paramsOrCallback === 'function') {
+                callback = paramsOrCallback;
+                params =
+                    {};
+                options = {};
+            }
+            if (typeof optionsOrCallback === 'function') {
+                callback = optionsOrCallback;
+                options = {};
+            }
+            const rootUrl = options.rootUrl || 'https://file.googleapis.com/';
+            const parameters = {
+                options: Object.assign({
+                    url: (rootUrl + '/v1/{+name}:unfreeze').replace(/([^:]\/)\/+/g, '$1'),
+                    method: 'POST',
+                    apiVersion: '',
+                }, options),
+                params,
+                requiredParams: ['name'],
+                pathParams: ['name'],
+                context: this.context,
+            };
+            if (callback) {
+                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
+            }
+            else {
+                return (0, googleapis_common_1.createAPIRequest)(parameters);
+            }
+        }
+    }
+    file_v1.Resource$Projects$Locations$Volumepools$Volumes = Resource$Projects$Locations$Volumepools$Volumes;
 })(file_v1 || (exports.file_v1 = file_v1 = {}));
 //# sourceMappingURL=v1.js.map
 
@@ -681453,19 +682173,13 @@ var gmail_v1;
 // See the License for the specific language governing permissions and
 // limitations under the License.
 Object.defineProperty(exports, "__esModule", ({ value: true }));
-exports.AuthPlus = exports.gmailpostmastertools_v2 = exports.gmailpostmastertools_v1beta1 = exports.gmailpostmastertools_v1 = exports.auth = exports.VERSIONS = void 0;
+exports.AuthPlus = exports.gmailpostmastertools_v2 = exports.auth = exports.VERSIONS = void 0;
 exports.gmailpostmastertools = gmailpostmastertools;
 /*! THIS FILE IS AUTO-GENERATED */
 const googleapis_common_1 = __nccwpck_require__(16782);
-const v1_1 = __nccwpck_require__(86439);
-Object.defineProperty(exports, "gmailpostmastertools_v1", ({ enumerable: true, get: function () { return v1_1.gmailpostmastertools_v1; } }));
-const v1beta1_1 = __nccwpck_require__(770);
-Object.defineProperty(exports, "gmailpostmastertools_v1beta1", ({ enumerable: true, get: function () { return v1beta1_1.gmailpostmastertools_v1beta1; } }));
 const v2_1 = __nccwpck_require__(82714);
 Object.defineProperty(exports, "gmailpostmastertools_v2", ({ enumerable: true, get: function () { return v2_1.gmailpostmastertools_v2; } }));
 exports.VERSIONS = {
-    v1: v1_1.gmailpostmastertools_v1.Gmailpostmastertools,
-    v1beta1: v1beta1_1.gmailpostmastertools_v1beta1.Gmailpostmastertools,
     v2: v2_1.gmailpostmastertools_v2.Gmailpostmastertools,
 };
 function gmailpostmastertools(versionOrOptions) {
@@ -681476,398 +682190,6 @@ exports.auth = auth;
 var googleapis_common_2 = __nccwpck_require__(16782);
 Object.defineProperty(exports, "AuthPlus", ({ enumerable: true, get: function () { return googleapis_common_2.AuthPlus; } }));
 //# sourceMappingURL=index.js.map
-
-/***/ }),
-
-/***/ 86439:
-/***/ ((__unused_webpack_module, exports, __nccwpck_require__) => {
-
-
-// Copyright 2020 Google LLC
-// Licensed under the Apache License, Version 2.0 (the "License");
-// you may not use this file except in compliance with the License.
-// You may obtain a copy of the License at
-//
-//    http://www.apache.org/licenses/LICENSE-2.0
-//
-// Unless required by applicable law or agreed to in writing, software
-// distributed under the License is distributed on an "AS IS" BASIS,
-// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-// See the License for the specific language governing permissions and
-// limitations under the License.
-Object.defineProperty(exports, "__esModule", ({ value: true }));
-exports.gmailpostmastertools_v1 = void 0;
-/* eslint-disable @typescript-eslint/no-explicit-any */
-/* eslint-disable @typescript-eslint/no-unused-vars */
-/* eslint-disable @typescript-eslint/no-empty-interface */
-/* eslint-disable @typescript-eslint/no-namespace */
-/* eslint-disable no-irregular-whitespace */
-const googleapis_common_1 = __nccwpck_require__(16782);
-var gmailpostmastertools_v1;
-(function (gmailpostmastertools_v1) {
-    /**
-     * Gmail Postmaster Tools API
-     *
-     * The Postmaster Tools API is a RESTful API that provides programmatic access to email traffic metrics (like spam reports, delivery errors etc) otherwise available through the Gmail Postmaster Tools UI currently.
-     *
-     * @example
-     * ```js
-     * const {google} = require('googleapis');
-     * const gmailpostmastertools = google.gmailpostmastertools('v1');
-     * ```
-     */
-    class Gmailpostmastertools {
-        context;
-        domains;
-        constructor(options, google) {
-            this.context = {
-                _options: options || {},
-                google,
-            };
-            this.domains = new Resource$Domains(this.context);
-        }
-    }
-    gmailpostmastertools_v1.Gmailpostmastertools = Gmailpostmastertools;
-    class Resource$Domains {
-        context;
-        trafficStats;
-        constructor(context) {
-            this.context = context;
-            this.trafficStats = new Resource$Domains$Trafficstats(this.context);
-        }
-        get(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback || {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://gmailpostmastertools.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v1/{+name}').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'GET',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['name'],
-                pathParams: ['name'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        list(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback || {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://gmailpostmastertools.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v1/domains').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'GET',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: [],
-                pathParams: [],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-    }
-    gmailpostmastertools_v1.Resource$Domains = Resource$Domains;
-    class Resource$Domains$Trafficstats {
-        context;
-        constructor(context) {
-            this.context = context;
-        }
-        get(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://gmailpostmastertools.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v1/{+name}').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'GET',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['name'],
-                pathParams: ['name'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        list(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://gmailpostmastertools.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v1/{+parent}/trafficStats').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'GET',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['parent'],
-                pathParams: ['parent'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-    }
-    gmailpostmastertools_v1.Resource$Domains$Trafficstats = Resource$Domains$Trafficstats;
-})(gmailpostmastertools_v1 || (exports.gmailpostmastertools_v1 = gmailpostmastertools_v1 = {}));
-//# sourceMappingURL=v1.js.map
-
-/***/ }),
-
-/***/ 770:
-/***/ ((__unused_webpack_module, exports, __nccwpck_require__) => {
-
-
-// Copyright 2020 Google LLC
-// Licensed under the Apache License, Version 2.0 (the "License");
-// you may not use this file except in compliance with the License.
-// You may obtain a copy of the License at
-//
-//    http://www.apache.org/licenses/LICENSE-2.0
-//
-// Unless required by applicable law or agreed to in writing, software
-// distributed under the License is distributed on an "AS IS" BASIS,
-// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-// See the License for the specific language governing permissions and
-// limitations under the License.
-Object.defineProperty(exports, "__esModule", ({ value: true }));
-exports.gmailpostmastertools_v1beta1 = void 0;
-/* eslint-disable @typescript-eslint/no-explicit-any */
-/* eslint-disable @typescript-eslint/no-unused-vars */
-/* eslint-disable @typescript-eslint/no-empty-interface */
-/* eslint-disable @typescript-eslint/no-namespace */
-/* eslint-disable no-irregular-whitespace */
-const googleapis_common_1 = __nccwpck_require__(16782);
-var gmailpostmastertools_v1beta1;
-(function (gmailpostmastertools_v1beta1) {
-    /**
-     * Gmail Postmaster Tools API
-     *
-     * The Postmaster Tools API is a RESTful API that provides programmatic access to email traffic metrics (like spam reports, delivery errors etc) otherwise available through the Gmail Postmaster Tools UI currently.
-     *
-     * @example
-     * ```js
-     * const {google} = require('googleapis');
-     * const gmailpostmastertools = google.gmailpostmastertools('v1beta1');
-     * ```
-     */
-    class Gmailpostmastertools {
-        context;
-        domains;
-        constructor(options, google) {
-            this.context = {
-                _options: options || {},
-                google,
-            };
-            this.domains = new Resource$Domains(this.context);
-        }
-    }
-    gmailpostmastertools_v1beta1.Gmailpostmastertools = Gmailpostmastertools;
-    class Resource$Domains {
-        context;
-        trafficStats;
-        constructor(context) {
-            this.context = context;
-            this.trafficStats = new Resource$Domains$Trafficstats(this.context);
-        }
-        get(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback || {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://gmailpostmastertools.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v1beta1/{+name}').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'GET',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['name'],
-                pathParams: ['name'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        list(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback || {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://gmailpostmastertools.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v1beta1/domains').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'GET',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: [],
-                pathParams: [],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-    }
-    gmailpostmastertools_v1beta1.Resource$Domains = Resource$Domains;
-    class Resource$Domains$Trafficstats {
-        context;
-        constructor(context) {
-            this.context = context;
-        }
-        get(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://gmailpostmastertools.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v1beta1/{+name}').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'GET',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['name'],
-                pathParams: ['name'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        list(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://gmailpostmastertools.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v1beta1/{+parent}/trafficStats').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'GET',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['parent'],
-                pathParams: ['parent'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-    }
-    gmailpostmastertools_v1beta1.Resource$Domains$Trafficstats = Resource$Domains$Trafficstats;
-})(gmailpostmastertools_v1beta1 || (exports.gmailpostmastertools_v1beta1 = gmailpostmastertools_v1beta1 = {}));
-//# sourceMappingURL=v1beta1.js.map
 
 /***/ }),
 
@@ -741247,7 +741569,7 @@ var merchantapi_conversions_v1;
     /**
      * Merchant API
      *
-     * Programmatically manage your Merchant Center Accounts.
+     * Merchant API is the primary way merchants and partners send product, inventory, and pricing updates to Merchant Center. Its suite of specialized sub-APIs helps merchants grow across Google with promotions, loyalty, order tracking, issue resolution, and competitive insights.
      *
      * @example
      * ```js
@@ -742171,7 +742493,7 @@ var merchantapi_issueresolution_v1;
     /**
      * Merchant API
      *
-     * Programmatically manage your Merchant Center Accounts.
+     * Merchant API is the primary way merchants and partners send product, inventory, and pricing updates to Merchant Center. Its suite of specialized sub-APIs helps merchants grow across Google with promotions, loyalty, order tracking, issue resolution, and competitive insights.
      *
      * @example
      * ```js
@@ -742700,7 +743022,7 @@ var merchantapi_loyaltycustomers_v1;
     /**
      * Merchant API
      *
-     * Programmatically manage your Merchant Center Accounts.
+     * Merchant API is the primary way merchants and partners send product, inventory, and pricing updates to Merchant Center. Its suite of specialized sub-APIs helps merchants grow across Google with promotions, loyalty, order tracking, issue resolution, and competitive insights.
      *
      * @example
      * ```js
@@ -743035,7 +743357,7 @@ var merchantapi_ordertracking_v1;
     /**
      * Merchant API
      *
-     * Programmatically manage your Merchant Center Accounts.
+     * Merchant API is the primary way merchants and partners send product, inventory, and pricing updates to Merchant Center. Its suite of specialized sub-APIs helps merchants grow across Google with promotions, loyalty, order tracking, issue resolution, and competitive insights.
      *
      * @example
      * ```js
@@ -743542,7 +743864,7 @@ var merchantapi_quota_v1;
     /**
      * Merchant API
      *
-     * Programmatically manage your Merchant Center Accounts.
+     * Merchant API is the primary way merchants and partners send product, inventory, and pricing updates to Merchant Center. Its suite of specialized sub-APIs helps merchants grow across Google with promotions, loyalty, order tracking, issue resolution, and competitive insights.
      *
      * @example
      * ```js
@@ -803891,12 +804213,14 @@ var observability_v1;
         context;
         buckets;
         operations;
+        reports;
         scopes;
         traceScopes;
         constructor(context) {
             this.context = context;
             this.buckets = new Resource$Projects$Locations$Buckets(this.context);
             this.operations = new Resource$Projects$Locations$Operations(this.context);
+            this.reports = new Resource$Projects$Locations$Reports(this.context);
             this.scopes = new Resource$Projects$Locations$Scopes(this.context);
             this.traceScopes = new Resource$Projects$Locations$Tracescopes(this.context);
         }
@@ -804654,6 +804978,205 @@ var observability_v1;
         }
     }
     observability_v1.Resource$Projects$Locations$Operations = Resource$Projects$Locations$Operations;
+    class Resource$Projects$Locations$Reports {
+        context;
+        constructor(context) {
+            this.context = context;
+        }
+        create(paramsOrCallback, optionsOrCallback, callback) {
+            let params = (paramsOrCallback ||
+                {});
+            let options = (optionsOrCallback || {});
+            if (typeof paramsOrCallback === 'function') {
+                callback = paramsOrCallback;
+                params = {};
+                options = {};
+            }
+            if (typeof optionsOrCallback === 'function') {
+                callback = optionsOrCallback;
+                options = {};
+            }
+            const rootUrl = options.rootUrl || 'https://observability.googleapis.com/';
+            const parameters = {
+                options: Object.assign({
+                    url: (rootUrl + '/v1/{+parent}/reports').replace(/([^:]\/)\/+/g, '$1'),
+                    method: 'POST',
+                    apiVersion: '',
+                }, options),
+                params,
+                requiredParams: ['parent'],
+                pathParams: ['parent'],
+                context: this.context,
+            };
+            if (callback) {
+                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
+            }
+            else {
+                return (0, googleapis_common_1.createAPIRequest)(parameters);
+            }
+        }
+        delete(paramsOrCallback, optionsOrCallback, callback) {
+            let params = (paramsOrCallback ||
+                {});
+            let options = (optionsOrCallback || {});
+            if (typeof paramsOrCallback === 'function') {
+                callback = paramsOrCallback;
+                params = {};
+                options = {};
+            }
+            if (typeof optionsOrCallback === 'function') {
+                callback = optionsOrCallback;
+                options = {};
+            }
+            const rootUrl = options.rootUrl || 'https://observability.googleapis.com/';
+            const parameters = {
+                options: Object.assign({
+                    url: (rootUrl + '/v1/{+name}').replace(/([^:]\/)\/+/g, '$1'),
+                    method: 'DELETE',
+                    apiVersion: '',
+                }, options),
+                params,
+                requiredParams: ['name'],
+                pathParams: ['name'],
+                context: this.context,
+            };
+            if (callback) {
+                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
+            }
+            else {
+                return (0, googleapis_common_1.createAPIRequest)(parameters);
+            }
+        }
+        get(paramsOrCallback, optionsOrCallback, callback) {
+            let params = (paramsOrCallback ||
+                {});
+            let options = (optionsOrCallback || {});
+            if (typeof paramsOrCallback === 'function') {
+                callback = paramsOrCallback;
+                params = {};
+                options = {};
+            }
+            if (typeof optionsOrCallback === 'function') {
+                callback = optionsOrCallback;
+                options = {};
+            }
+            const rootUrl = options.rootUrl || 'https://observability.googleapis.com/';
+            const parameters = {
+                options: Object.assign({
+                    url: (rootUrl + '/v1/{+name}').replace(/([^:]\/)\/+/g, '$1'),
+                    method: 'GET',
+                    apiVersion: '',
+                }, options),
+                params,
+                requiredParams: ['name'],
+                pathParams: ['name'],
+                context: this.context,
+            };
+            if (callback) {
+                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
+            }
+            else {
+                return (0, googleapis_common_1.createAPIRequest)(parameters);
+            }
+        }
+        list(paramsOrCallback, optionsOrCallback, callback) {
+            let params = (paramsOrCallback ||
+                {});
+            let options = (optionsOrCallback || {});
+            if (typeof paramsOrCallback === 'function') {
+                callback = paramsOrCallback;
+                params = {};
+                options = {};
+            }
+            if (typeof optionsOrCallback === 'function') {
+                callback = optionsOrCallback;
+                options = {};
+            }
+            const rootUrl = options.rootUrl || 'https://observability.googleapis.com/';
+            const parameters = {
+                options: Object.assign({
+                    url: (rootUrl + '/v1/{+parent}/reports').replace(/([^:]\/)\/+/g, '$1'),
+                    method: 'GET',
+                    apiVersion: '',
+                }, options),
+                params,
+                requiredParams: ['parent'],
+                pathParams: ['parent'],
+                context: this.context,
+            };
+            if (callback) {
+                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
+            }
+            else {
+                return (0, googleapis_common_1.createAPIRequest)(parameters);
+            }
+        }
+        patch(paramsOrCallback, optionsOrCallback, callback) {
+            let params = (paramsOrCallback ||
+                {});
+            let options = (optionsOrCallback || {});
+            if (typeof paramsOrCallback === 'function') {
+                callback = paramsOrCallback;
+                params = {};
+                options = {};
+            }
+            if (typeof optionsOrCallback === 'function') {
+                callback = optionsOrCallback;
+                options = {};
+            }
+            const rootUrl = options.rootUrl || 'https://observability.googleapis.com/';
+            const parameters = {
+                options: Object.assign({
+                    url: (rootUrl + '/v1/{+name}').replace(/([^:]\/)\/+/g, '$1'),
+                    method: 'PATCH',
+                    apiVersion: '',
+                }, options),
+                params,
+                requiredParams: ['name'],
+                pathParams: ['name'],
+                context: this.context,
+            };
+            if (callback) {
+                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
+            }
+            else {
+                return (0, googleapis_common_1.createAPIRequest)(parameters);
+            }
+        }
+        send(paramsOrCallback, optionsOrCallback, callback) {
+            let params = (paramsOrCallback ||
+                {});
+            let options = (optionsOrCallback || {});
+            if (typeof paramsOrCallback === 'function') {
+                callback = paramsOrCallback;
+                params = {};
+                options = {};
+            }
+            if (typeof optionsOrCallback === 'function') {
+                callback = optionsOrCallback;
+                options = {};
+            }
+            const rootUrl = options.rootUrl || 'https://observability.googleapis.com/';
+            const parameters = {
+                options: Object.assign({
+                    url: (rootUrl + '/v1/{+name}:send').replace(/([^:]\/)\/+/g, '$1'),
+                    method: 'POST',
+                    apiVersion: '',
+                }, options),
+                params,
+                requiredParams: ['name'],
+                pathParams: ['name'],
+                context: this.context,
+            };
+            if (callback) {
+                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
+            }
+            else {
+                return (0, googleapis_common_1.createAPIRequest)(parameters);
+            }
+        }
+    }
+    observability_v1.Resource$Projects$Locations$Reports = Resource$Projects$Locations$Reports;
     class Resource$Projects$Locations$Scopes {
         context;
         constructor(context) {
@@ -809330,6 +809853,39 @@ var oracledatabase_v1;
                 params,
                 requiredParams: ['parent'],
                 pathParams: ['parent'],
+                context: this.context,
+            };
+            if (callback) {
+                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
+            }
+            else {
+                return (0, googleapis_common_1.createAPIRequest)(parameters);
+            }
+        }
+        patch(paramsOrCallback, optionsOrCallback, callback) {
+            let params = (paramsOrCallback ||
+                {});
+            let options = (optionsOrCallback || {});
+            if (typeof paramsOrCallback === 'function') {
+                callback = paramsOrCallback;
+                params =
+                    {};
+                options = {};
+            }
+            if (typeof optionsOrCallback === 'function') {
+                callback = optionsOrCallback;
+                options = {};
+            }
+            const rootUrl = options.rootUrl || 'https://oracledatabase.googleapis.com/';
+            const parameters = {
+                options: Object.assign({
+                    url: (rootUrl + '/v1/{+name}').replace(/([^:]\/)\/+/g, '$1'),
+                    method: 'PATCH',
+                    apiVersion: '',
+                }, options),
+                params,
+                requiredParams: ['name'],
+                pathParams: ['name'],
                 context: this.context,
             };
             if (callback) {
@@ -874699,72 +875255,22 @@ var searchads360_v23;
      */
     class Searchads360 {
         context;
-        audienceInsights;
         customers;
         geoTargetConstants;
-        incentives;
-        keywordThemeConstants;
         searchAds360Fields;
-        v23;
         constructor(options, google) {
             this.context = {
                 _options: options || {},
                 google,
             };
-            this.audienceInsights = new Resource$Audienceinsights(this.context);
             this.customers = new Resource$Customers(this.context);
             this.geoTargetConstants = new Resource$Geotargetconstants(this.context);
-            this.incentives = new Resource$Incentives(this.context);
-            this.keywordThemeConstants = new Resource$Keywordthemeconstants(this.context);
             this.searchAds360Fields = new Resource$Searchads360fields(this.context);
-            this.v23 = new Resource$V23(this.context);
         }
     }
     searchads360_v23.Searchads360 = Searchads360;
-    class Resource$Audienceinsights {
-        context;
-        constructor(context) {
-            this.context = context;
-        }
-        listInsightsEligibleDates(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params =
-                    {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23/audienceInsights:listInsightsEligibleDates').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: [],
-                pathParams: [],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-    }
-    searchads360_v23.Resource$Audienceinsights = Resource$Audienceinsights;
     class Resource$Customers {
         context;
-        accountBudgetProposals;
-        accountLinks;
         adGroupAdLabels;
         adGroupAds;
         adGroupAssets;
@@ -874790,7 +875296,6 @@ var searchads360_v23;
         biddingDataExclusions;
         biddingSeasonalityAdjustments;
         biddingStrategies;
-        billingSetups;
         campaignAssets;
         campaignAssetSets;
         campaignBidModifiers;
@@ -874823,44 +875328,25 @@ var searchads360_v23;
         customerManagerLinks;
         customerNegativeCriteria;
         customerSkAdNetworkConversionValueSchemas;
-        customerUserAccesses;
-        customerUserAccessInvitations;
         customInterests;
         customizerAttributes;
-        dataLinks;
         experimentArms;
         experiments;
         Goals;
-        incentives;
-        invoices;
-        keywordPlanAdGroupKeywords;
-        keywordPlanAdGroups;
-        keywordPlanCampaignKeywords;
-        keywordPlanCampaigns;
-        keywordPlans;
         labels;
         localServices;
         localServicesLeads;
-        offlineUserDataJobs;
-        paymentsAccounts;
-        productLinkInvitations;
-        productLinks;
-        recommendations;
+        operations;
         recommendationSubscriptions;
         remarketingActions;
         searchAds360;
         searchAds360Campaigns;
         sharedCriteria;
         sharedSets;
-        smartCampaignSettings;
-        thirdPartyAppAnalyticsLinks;
         userListCustomerTypes;
         userLists;
         constructor(context) {
             this.context = context;
-            this.accountBudgetProposals =
-                new Resource$Customers$Accountbudgetproposals(this.context);
-            this.accountLinks = new Resource$Customers$Accountlinks(this.context);
             this.adGroupAdLabels = new Resource$Customers$Adgroupadlabels(this.context);
             this.adGroupAds = new Resource$Customers$Adgroupads(this.context);
             this.adGroupAssets = new Resource$Customers$Adgroupassets(this.context);
@@ -874890,7 +875376,6 @@ var searchads360_v23;
             this.biddingSeasonalityAdjustments =
                 new Resource$Customers$Biddingseasonalityadjustments(this.context);
             this.biddingStrategies = new Resource$Customers$Biddingstrategies(this.context);
-            this.billingSetups = new Resource$Customers$Billingsetups(this.context);
             this.campaignAssets = new Resource$Customers$Campaignassets(this.context);
             this.campaignAssetSets = new Resource$Customers$Campaignassetsets(this.context);
             this.campaignBidModifiers = new Resource$Customers$Campaignbidmodifiers(this.context);
@@ -874930,33 +875415,15 @@ var searchads360_v23;
                 new Resource$Customers$Customernegativecriteria(this.context);
             this.customerSkAdNetworkConversionValueSchemas =
                 new Resource$Customers$Customerskadnetworkconversionvalueschemas(this.context);
-            this.customerUserAccesses = new Resource$Customers$Customeruseraccesses(this.context);
-            this.customerUserAccessInvitations =
-                new Resource$Customers$Customeruseraccessinvitations(this.context);
             this.customInterests = new Resource$Customers$Custominterests(this.context);
             this.customizerAttributes = new Resource$Customers$Customizerattributes(this.context);
-            this.dataLinks = new Resource$Customers$Datalinks(this.context);
             this.experimentArms = new Resource$Customers$Experimentarms(this.context);
             this.experiments = new Resource$Customers$Experiments(this.context);
             this.Goals = new Resource$Customers$Goals(this.context);
-            this.incentives = new Resource$Customers$Incentives(this.context);
-            this.invoices = new Resource$Customers$Invoices(this.context);
-            this.keywordPlanAdGroupKeywords =
-                new Resource$Customers$Keywordplanadgroupkeywords(this.context);
-            this.keywordPlanAdGroups = new Resource$Customers$Keywordplanadgroups(this.context);
-            this.keywordPlanCampaignKeywords =
-                new Resource$Customers$Keywordplancampaignkeywords(this.context);
-            this.keywordPlanCampaigns = new Resource$Customers$Keywordplancampaigns(this.context);
-            this.keywordPlans = new Resource$Customers$Keywordplans(this.context);
             this.labels = new Resource$Customers$Labels(this.context);
             this.localServices = new Resource$Customers$Localservices(this.context);
             this.localServicesLeads = new Resource$Customers$Localservicesleads(this.context);
-            this.offlineUserDataJobs = new Resource$Customers$Offlineuserdatajobs(this.context);
-            this.paymentsAccounts = new Resource$Customers$Paymentsaccounts(this.context);
-            this.productLinkInvitations =
-                new Resource$Customers$Productlinkinvitations(this.context);
-            this.productLinks = new Resource$Customers$Productlinks(this.context);
-            this.recommendations = new Resource$Customers$Recommendations(this.context);
+            this.operations = new Resource$Customers$Operations(this.context);
             this.recommendationSubscriptions =
                 new Resource$Customers$Recommendationsubscriptions(this.context);
             this.remarketingActions = new Resource$Customers$Remarketingactions(this.context);
@@ -874964,9 +875431,6 @@ var searchads360_v23;
             this.searchAds360Campaigns = new Resource$Customers$Searchads360campaigns(this.context);
             this.sharedCriteria = new Resource$Customers$Sharedcriteria(this.context);
             this.sharedSets = new Resource$Customers$Sharedsets(this.context);
-            this.smartCampaignSettings = new Resource$Customers$Smartcampaignsettings(this.context);
-            this.thirdPartyAppAnalyticsLinks =
-                new Resource$Customers$Thirdpartyappanalyticslinks(this.context);
             this.userListCustomerTypes = new Resource$Customers$Userlistcustomertypes(this.context);
             this.userLists = new Resource$Customers$Userlists(this.context);
         }
@@ -874988,435 +875452,6 @@ var searchads360_v23;
                 options: Object.assign({
                     url: (rootUrl + '/v23/customers/{+customerId}:createCustomerClient').replace(/([^:]\/)\/+/g, '$1'),
                     method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        generateAdGroupThemes(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23/customers/{+customerId}:generateAdGroupThemes').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        generateAudienceCompositionInsights(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params =
-                    {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl +
-                        '/v23/customers/{+customerId}:generateAudienceCompositionInsights').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        generateAudienceDefinition(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl +
-                        '/v23/customers/{+customerId}:generateAudienceDefinition').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        generateAudienceOverlapInsights(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params =
-                    {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl +
-                        '/v23/customers/{+customerId}:generateAudienceOverlapInsights').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        generateBenchmarksMetrics(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23/customers/{+customerId}:generateBenchmarksMetrics').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        generateInsightsFinderReport(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl +
-                        '/v23/customers/{+customerId}:generateInsightsFinderReport').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        generateKeywordForecastMetrics(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl +
-                        '/v23/customers/{+customerId}:generateKeywordForecastMetrics').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        generateKeywordHistoricalMetrics(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params =
-                    {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl +
-                        '/v23/customers/{+customerId}:generateKeywordHistoricalMetrics').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        generateKeywordIdeas(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23/customers/{+customerId}:generateKeywordIdeas').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        generateReachForecast(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23/customers/{+customerId}:generateReachForecast').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        generateSuggestedTargetingInsights(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params =
-                    {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl +
-                        '/v23/customers/{+customerId}:generateSuggestedTargetingInsights').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        generateTargetingSuggestionMetrics(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params =
-                    {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl +
-                        '/v23/customers/{+customerId}:generateTargetingSuggestionMetrics').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        getIdentityVerification(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23/customers/{+customerId}/getIdentityVerification').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'GET',
                     apiVersion: '',
                 }, options),
                 params,
@@ -875513,170 +875548,6 @@ var searchads360_v23;
                 options: Object.assign({
                     url: (rootUrl +
                         '/v23/customers/{+customerId}:removeCampaignAutomaticallyCreatedAsset').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        searchAudienceInsightsAttributes(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params =
-                    {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl +
-                        '/v23/customers/{+customerId}:searchAudienceInsightsAttributes').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        startIdentityVerification(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23/customers/{+customerId}:startIdentityVerification').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        suggestKeywordThemes(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23/customers/{+customerId}:suggestKeywordThemes').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        suggestSmartCampaignAd(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23/customers/{+customerId}:suggestSmartCampaignAd').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        suggestSmartCampaignBudgetOptions(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params =
-                    {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl +
-                        '/v23/customers/{+customerId}:suggestSmartCampaignBudgetOptions').replace(/([^:]\/)\/+/g, '$1'),
                     method: 'POST',
                     apiVersion: '',
                 }, options),
@@ -875821,151 +875692,8 @@ var searchads360_v23;
                 return (0, googleapis_common_1.createAPIRequest)(parameters);
             }
         }
-        uploadUserData(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23/customers/{+customerId}:uploadUserData').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
     }
     searchads360_v23.Resource$Customers = Resource$Customers;
-    class Resource$Customers$Accountbudgetproposals {
-        context;
-        constructor(context) {
-            this.context = context;
-        }
-        mutate(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl +
-                        '/v23/customers/{+customerId}/accountBudgetProposals:mutate').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-    }
-    searchads360_v23.Resource$Customers$Accountbudgetproposals = Resource$Customers$Accountbudgetproposals;
-    class Resource$Customers$Accountlinks {
-        context;
-        constructor(context) {
-            this.context = context;
-        }
-        create(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23/customers/{+customerId}/accountLinks:create').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        mutate(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23/customers/{+customerId}/accountLinks:mutate').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-    }
-    searchads360_v23.Resource$Customers$Accountlinks = Resource$Customers$Accountlinks;
     class Resource$Customers$Adgroupadlabels {
         context;
         constructor(context) {
@@ -877079,45 +876807,6 @@ var searchads360_v23;
         }
     }
     searchads360_v23.Resource$Customers$Biddingstrategies = Resource$Customers$Biddingstrategies;
-    class Resource$Customers$Billingsetups {
-        context;
-        constructor(context) {
-            this.context = context;
-        }
-        mutate(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23/customers/{+customerId}/billingSetups:mutate').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-    }
-    searchads360_v23.Resource$Customers$Billingsetups = Resource$Customers$Billingsetups;
     class Resource$Customers$Campaignassets {
         context;
         constructor(context) {
@@ -878553,87 +878242,6 @@ var searchads360_v23;
         }
     }
     searchads360_v23.Resource$Customers$Customerskadnetworkconversionvalueschemas = Resource$Customers$Customerskadnetworkconversionvalueschemas;
-    class Resource$Customers$Customeruseraccesses {
-        context;
-        constructor(context) {
-            this.context = context;
-        }
-        mutate(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl +
-                        '/v23/customers/{+customerId}/customerUserAccesses:mutate').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-    }
-    searchads360_v23.Resource$Customers$Customeruseraccesses = Resource$Customers$Customeruseraccesses;
-    class Resource$Customers$Customeruseraccessinvitations {
-        context;
-        constructor(context) {
-            this.context = context;
-        }
-        mutate(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params =
-                    {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl +
-                        '/v23/customers/{+customerId}/customerUserAccessInvitations:mutate').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-    }
-    searchads360_v23.Resource$Customers$Customeruseraccessinvitations = Resource$Customers$Customeruseraccessinvitations;
     class Resource$Customers$Custominterests {
         context;
         constructor(context) {
@@ -878713,109 +878321,6 @@ var searchads360_v23;
         }
     }
     searchads360_v23.Resource$Customers$Customizerattributes = Resource$Customers$Customizerattributes;
-    class Resource$Customers$Datalinks {
-        context;
-        constructor(context) {
-            this.context = context;
-        }
-        create(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23/customers/{+customerId}/dataLinks:create').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        remove(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23/customers/{+customerId}/dataLinks:remove').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        update(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23/customers/{+customerId}/dataLinks:update').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-    }
-    searchads360_v23.Resource$Customers$Datalinks = Resource$Customers$Datalinks;
     class Resource$Customers$Experimentarms {
         context;
         constructor(context) {
@@ -879094,286 +878599,6 @@ var searchads360_v23;
         }
     }
     searchads360_v23.Resource$Customers$Goals = Resource$Customers$Goals;
-    class Resource$Customers$Incentives {
-        context;
-        constructor(context) {
-            this.context = context;
-        }
-        applyIncentive(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl +
-                        '/v23/customers/{+customerId}/incentives/{+selectedIncentiveId}:applyIncentive').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId', 'selectedIncentiveId'],
-                pathParams: ['customerId', 'selectedIncentiveId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-    }
-    searchads360_v23.Resource$Customers$Incentives = Resource$Customers$Incentives;
-    class Resource$Customers$Invoices {
-        context;
-        constructor(context) {
-            this.context = context;
-        }
-        list(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23/customers/{+customerId}/invoices').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'GET',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-    }
-    searchads360_v23.Resource$Customers$Invoices = Resource$Customers$Invoices;
-    class Resource$Customers$Keywordplanadgroupkeywords {
-        context;
-        constructor(context) {
-            this.context = context;
-        }
-        mutate(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params =
-                    {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl +
-                        '/v23/customers/{+customerId}/keywordPlanAdGroupKeywords:mutate').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-    }
-    searchads360_v23.Resource$Customers$Keywordplanadgroupkeywords = Resource$Customers$Keywordplanadgroupkeywords;
-    class Resource$Customers$Keywordplanadgroups {
-        context;
-        constructor(context) {
-            this.context = context;
-        }
-        mutate(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl +
-                        '/v23/customers/{+customerId}/keywordPlanAdGroups:mutate').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-    }
-    searchads360_v23.Resource$Customers$Keywordplanadgroups = Resource$Customers$Keywordplanadgroups;
-    class Resource$Customers$Keywordplancampaignkeywords {
-        context;
-        constructor(context) {
-            this.context = context;
-        }
-        mutate(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params =
-                    {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl +
-                        '/v23/customers/{+customerId}/keywordPlanCampaignKeywords:mutate').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-    }
-    searchads360_v23.Resource$Customers$Keywordplancampaignkeywords = Resource$Customers$Keywordplancampaignkeywords;
-    class Resource$Customers$Keywordplancampaigns {
-        context;
-        constructor(context) {
-            this.context = context;
-        }
-        mutate(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl +
-                        '/v23/customers/{+customerId}/keywordPlanCampaigns:mutate').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-    }
-    searchads360_v23.Resource$Customers$Keywordplancampaigns = Resource$Customers$Keywordplancampaigns;
-    class Resource$Customers$Keywordplans {
-        context;
-        constructor(context) {
-            this.context = context;
-        }
-        mutate(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23/customers/{+customerId}/keywordPlans:mutate').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-    }
-    searchads360_v23.Resource$Customers$Keywordplans = Resource$Customers$Keywordplans;
     class Resource$Customers$Labels {
         context;
         constructor(context) {
@@ -879494,45 +878719,12 @@ var searchads360_v23;
         }
     }
     searchads360_v23.Resource$Customers$Localservicesleads = Resource$Customers$Localservicesleads;
-    class Resource$Customers$Offlineuserdatajobs {
+    class Resource$Customers$Operations {
         context;
         constructor(context) {
             this.context = context;
         }
-        addOperations(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params =
-                    {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23/{+resourceName}:addOperations').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['resourceName'],
-                pathParams: ['resourceName'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        create(paramsOrCallback, optionsOrCallback, callback) {
+        get(paramsOrCallback, optionsOrCallback, callback) {
             let params = (paramsOrCallback ||
                 {});
             let options = (optionsOrCallback || {});
@@ -879548,85 +878740,13 @@ var searchads360_v23;
             const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
             const parameters = {
                 options: Object.assign({
-                    url: (rootUrl +
-                        '/v23/customers/{+customerId}/offlineUserDataJobs:create').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        run(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23/{+resourceName}:run').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['resourceName'],
-                pathParams: ['resourceName'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-    }
-    searchads360_v23.Resource$Customers$Offlineuserdatajobs = Resource$Customers$Offlineuserdatajobs;
-    class Resource$Customers$Paymentsaccounts {
-        context;
-        constructor(context) {
-            this.context = context;
-        }
-        list(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23/customers/{+customerId}/paymentsAccounts').replace(/([^:]\/)\/+/g, '$1'),
+                    url: (rootUrl + '/v23/{+name}').replace(/([^:]\/)\/+/g, '$1'),
                     method: 'GET',
                     apiVersion: '',
                 }, options),
                 params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
+                requiredParams: ['name'],
+                pathParams: ['name'],
                 context: this.context,
             };
             if (callback) {
@@ -879637,287 +878757,7 @@ var searchads360_v23;
             }
         }
     }
-    searchads360_v23.Resource$Customers$Paymentsaccounts = Resource$Customers$Paymentsaccounts;
-    class Resource$Customers$Productlinkinvitations {
-        context;
-        constructor(context) {
-            this.context = context;
-        }
-        create(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl +
-                        '/v23/customers/{+customerId}/productLinkInvitations:create').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        remove(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl +
-                        '/v23/customers/{+customerId}/productLinkInvitations:remove').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        update(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl +
-                        '/v23/customers/{+customerId}/productLinkInvitations:update').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-    }
-    searchads360_v23.Resource$Customers$Productlinkinvitations = Resource$Customers$Productlinkinvitations;
-    class Resource$Customers$Productlinks {
-        context;
-        constructor(context) {
-            this.context = context;
-        }
-        create(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23/customers/{+customerId}/productLinks:create').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        remove(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23/customers/{+customerId}/productLinks:remove').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-    }
-    searchads360_v23.Resource$Customers$Productlinks = Resource$Customers$Productlinks;
-    class Resource$Customers$Recommendations {
-        context;
-        constructor(context) {
-            this.context = context;
-        }
-        apply(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23/customers/{+customerId}/recommendations:apply').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        dismiss(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23/customers/{+customerId}/recommendations:dismiss').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        generate(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23/customers/{+customerId}/recommendations:generate').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-    }
-    searchads360_v23.Resource$Customers$Recommendations = Resource$Customers$Recommendations;
+    searchads360_v23.Resource$Customers$Operations = Resource$Customers$Operations;
     class Resource$Customers$Recommendationsubscriptions {
         context;
         constructor(context) {
@@ -880187,119 +879027,6 @@ var searchads360_v23;
         }
     }
     searchads360_v23.Resource$Customers$Sharedsets = Resource$Customers$Sharedsets;
-    class Resource$Customers$Smartcampaignsettings {
-        context;
-        constructor(context) {
-            this.context = context;
-        }
-        getSmartCampaignStatus(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params =
-                    {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23/{+resourceName}:getSmartCampaignStatus').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'GET',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['resourceName'],
-                pathParams: ['resourceName'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        mutate(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl +
-                        '/v23/customers/{+customerId}/smartCampaignSettings:mutate').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['customerId'],
-                pathParams: ['customerId'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-    }
-    searchads360_v23.Resource$Customers$Smartcampaignsettings = Resource$Customers$Smartcampaignsettings;
-    class Resource$Customers$Thirdpartyappanalyticslinks {
-        context;
-        constructor(context) {
-            this.context = context;
-        }
-        regenerateShareableLinkId(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params =
-                    {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23/{+resourceName}:regenerateShareableLinkId').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: ['resourceName'],
-                pathParams: ['resourceName'],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-    }
-    searchads360_v23.Resource$Customers$Thirdpartyappanalyticslinks = Resource$Customers$Thirdpartyappanalyticslinks;
     class Resource$Customers$Userlistcustomertypes {
         context;
         constructor(context) {
@@ -880418,84 +879145,6 @@ var searchads360_v23;
         }
     }
     searchads360_v23.Resource$Geotargetconstants = Resource$Geotargetconstants;
-    class Resource$Incentives {
-        context;
-        constructor(context) {
-            this.context = context;
-        }
-        fetchIncentive(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23/incentives:fetchIncentive').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'GET',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: [],
-                pathParams: [],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-    }
-    searchads360_v23.Resource$Incentives = Resource$Incentives;
-    class Resource$Keywordthemeconstants {
-        context;
-        constructor(context) {
-            this.context = context;
-        }
-        suggest(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23/keywordThemeConstants:suggest').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: [],
-                pathParams: [],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-    }
-    searchads360_v23.Resource$Keywordthemeconstants = Resource$Keywordthemeconstants;
     class Resource$Searchads360fields {
         context;
         constructor(context) {
@@ -880567,301 +879216,6 @@ var searchads360_v23;
         }
     }
     searchads360_v23.Resource$Searchads360fields = Resource$Searchads360fields;
-    class Resource$V23 {
-        context;
-        constructor(context) {
-            this.context = context;
-        }
-        generateConversionRates(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23:generateConversionRates').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: [],
-                pathParams: [],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        listBenchmarksAvailableDates(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23:listBenchmarksAvailableDates').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: [],
-                pathParams: [],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        listBenchmarksLocations(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23:listBenchmarksLocations').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: [],
-                pathParams: [],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        listBenchmarksProducts(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23:listBenchmarksProducts').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: [],
-                pathParams: [],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        listBenchmarksSources(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23:listBenchmarksSources').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: [],
-                pathParams: [],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        listPlannableLocations(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23:listPlannableLocations').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: [],
-                pathParams: [],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        listPlannableProducts(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23:listPlannableProducts').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: [],
-                pathParams: [],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        listPlannableUserInterests(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23:listPlannableUserInterests').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: [],
-                pathParams: [],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-        listPlannableUserLists(paramsOrCallback, optionsOrCallback, callback) {
-            let params = (paramsOrCallback ||
-                {});
-            let options = (optionsOrCallback || {});
-            if (typeof paramsOrCallback === 'function') {
-                callback = paramsOrCallback;
-                params = {};
-                options = {};
-            }
-            if (typeof optionsOrCallback === 'function') {
-                callback = optionsOrCallback;
-                options = {};
-            }
-            const rootUrl = options.rootUrl || 'https://searchads360.googleapis.com/';
-            const parameters = {
-                options: Object.assign({
-                    url: (rootUrl + '/v23:listPlannableUserLists').replace(/([^:]\/)\/+/g, '$1'),
-                    method: 'POST',
-                    apiVersion: '',
-                }, options),
-                params,
-                requiredParams: [],
-                pathParams: [],
-                context: this.context,
-            };
-            if (callback) {
-                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
-            }
-            else {
-                return (0, googleapis_common_1.createAPIRequest)(parameters);
-            }
-        }
-    }
-    searchads360_v23.Resource$V23 = Resource$V23;
 })(searchads360_v23 || (exports.searchads360_v23 = searchads360_v23 = {}));
 //# sourceMappingURL=v23.js.map
 
@@ -942313,6 +940667,39 @@ var travelimpactmodel_v1;
                 return (0, googleapis_common_1.createAPIRequest)(parameters);
             }
         }
+        computeScope3DetailedFlightEmissions(paramsOrCallback, optionsOrCallback, callback) {
+            let params = (paramsOrCallback ||
+                {});
+            let options = (optionsOrCallback || {});
+            if (typeof paramsOrCallback === 'function') {
+                callback = paramsOrCallback;
+                params =
+                    {};
+                options = {};
+            }
+            if (typeof optionsOrCallback === 'function') {
+                callback = optionsOrCallback;
+                options = {};
+            }
+            const rootUrl = options.rootUrl || 'https://travelimpactmodel.googleapis.com/';
+            const parameters = {
+                options: Object.assign({
+                    url: (rootUrl + '/v1/flights:computeScope3DetailedFlightEmissions').replace(/([^:]\/)\/+/g, '$1'),
+                    method: 'POST',
+                    apiVersion: '',
+                }, options),
+                params,
+                requiredParams: [],
+                pathParams: [],
+                context: this.context,
+            };
+            if (callback) {
+                (0, googleapis_common_1.createAPIRequest)(parameters, callback);
+            }
+            else {
+                return (0, googleapis_common_1.createAPIRequest)(parameters);
+            }
+        }
         computeScope3FlightEmissions(paramsOrCallback, optionsOrCallback, callback) {
             let params = (paramsOrCallback ||
                 {});
@@ -972844,7 +971231,7 @@ __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export_
 __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = void 0;
 __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = void 0;
 __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = void 0;
-__webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = void 0;
+__webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = void 0;
 const googleapis_1 = __nccwpck_require__(19376);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return googleapis_1.GoogleApis; } });
 const google = new googleapis_1.GoogleApis();
@@ -973499,40 +971886,36 @@ var v1_134 = __nccwpck_require__(78038);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_134.gkeonprem_v1; } });
 var v1_135 = __nccwpck_require__(32948);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_135.gmail_v1; } });
-var v1_136 = __nccwpck_require__(86439);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_136.gmailpostmastertools_v1; } });
-var v1beta1_34 = __nccwpck_require__(770);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_34.gmailpostmastertools_v1beta1; } });
 var v2_32 = __nccwpck_require__(82714);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v2_32.gmailpostmastertools_v2; } });
-var v1_137 = __nccwpck_require__(714);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_137.groupsmigration_v1; } });
-var v1_138 = __nccwpck_require__(84947);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_138.groupssettings_v1; } });
+var v1_136 = __nccwpck_require__(714);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_136.groupsmigration_v1; } });
+var v1_137 = __nccwpck_require__(84947);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_137.groupssettings_v1; } });
 var v4_3 = __nccwpck_require__(76089);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v4_3.health_v4; } });
 var v4beta_1 = __nccwpck_require__(60851);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v4beta_1.health_v4beta; } });
-var v1_139 = __nccwpck_require__(12233);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_139.healthcare_v1; } });
-var v1beta1_35 = __nccwpck_require__(31004);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_35.healthcare_v1beta1; } });
-var v1_140 = __nccwpck_require__(34217);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_140.homegraph_v1; } });
-var v1_141 = __nccwpck_require__(18651);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_141.hypercomputecluster_v1; } });
-var v1_142 = __nccwpck_require__(23273);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_142.iam_v1; } });
+var v1_138 = __nccwpck_require__(12233);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_138.healthcare_v1; } });
+var v1beta1_34 = __nccwpck_require__(31004);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_34.healthcare_v1beta1; } });
+var v1_139 = __nccwpck_require__(34217);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_139.homegraph_v1; } });
+var v1_140 = __nccwpck_require__(18651);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_140.hypercomputecluster_v1; } });
+var v1_141 = __nccwpck_require__(23273);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_141.iam_v1; } });
 var v2_33 = __nccwpck_require__(38736);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v2_33.iam_v2; } });
 var v2beta_7 = __nccwpck_require__(5834);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v2beta_7.iam_v2beta; } });
-var v1_143 = __nccwpck_require__(5043);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_143.iamcredentials_v1; } });
-var v1_144 = __nccwpck_require__(34044);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_144.iap_v1; } });
-var v1beta1_36 = __nccwpck_require__(32859);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_36.iap_v1beta1; } });
+var v1_142 = __nccwpck_require__(5043);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_142.iamcredentials_v1; } });
+var v1_143 = __nccwpck_require__(34044);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_143.iap_v1; } });
+var v1beta1_35 = __nccwpck_require__(32859);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_35.iap_v1beta1; } });
 var v1alpha_23 = __nccwpck_require__(27870);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1alpha_23.ideahub_v1alpha; } });
 var v1beta_27 = __nccwpck_require__(48490);
@@ -973541,8 +971924,8 @@ var v2_34 = __nccwpck_require__(77595);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v2_34.identitytoolkit_v2; } });
 var v3_9 = __nccwpck_require__(78068);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v3_9.identitytoolkit_v3; } });
-var v1_145 = __nccwpck_require__(46376);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_145.ids_v1; } });
+var v1_144 = __nccwpck_require__(46376);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_144.ids_v1; } });
 var v3_10 = __nccwpck_require__(18534);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v3_10.indexing_v3; } });
 var v1alpha_24 = __nccwpck_require__(41077);
@@ -973557,46 +971940,46 @@ var v3p1beta1_1 = __nccwpck_require__(90952);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v3p1beta1_1.jobs_v3p1beta1; } });
 var v4_4 = __nccwpck_require__(93191);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v4_4.jobs_v4; } });
-var v1_146 = __nccwpck_require__(77931);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_146.keep_v1; } });
-var v1_147 = __nccwpck_require__(51214);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_147.kgsearch_v1; } });
-var v1_148 = __nccwpck_require__(585);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_148.kmsinventory_v1; } });
-var v1_149 = __nccwpck_require__(7874);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_149.language_v1; } });
-var v1beta1_37 = __nccwpck_require__(86209);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_37.language_v1beta1; } });
+var v1_145 = __nccwpck_require__(77931);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_145.keep_v1; } });
+var v1_146 = __nccwpck_require__(51214);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_146.kgsearch_v1; } });
+var v1_147 = __nccwpck_require__(585);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_147.kmsinventory_v1; } });
+var v1_148 = __nccwpck_require__(7874);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_148.language_v1; } });
+var v1beta1_36 = __nccwpck_require__(86209);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_36.language_v1beta1; } });
 var v1beta2_9 = __nccwpck_require__(33288);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta2_9.language_v1beta2; } });
 var v2_37 = __nccwpck_require__(21711);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v2_37.language_v2; } });
-var v1_150 = __nccwpck_require__(15376);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_150.libraryagent_v1; } });
-var v1_151 = __nccwpck_require__(76142);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_151.licensing_v1; } });
-var v1_152 = __nccwpck_require__(44955);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_152.localservices_v1; } });
+var v1_149 = __nccwpck_require__(15376);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_149.libraryagent_v1; } });
+var v1_150 = __nccwpck_require__(76142);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_150.licensing_v1; } });
+var v1_151 = __nccwpck_require__(44955);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_151.localservices_v1; } });
 var v2_38 = __nccwpck_require__(58904);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v2_38.logging_v2; } });
-var v1_153 = __nccwpck_require__(38752);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_153.looker_v1; } });
-var v1_154 = __nccwpck_require__(33859);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_154.managedidentities_v1; } });
+var v1_152 = __nccwpck_require__(38752);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_152.looker_v1; } });
+var v1_153 = __nccwpck_require__(33859);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_153.managedidentities_v1; } });
 var v1alpha1_8 = __nccwpck_require__(7824);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1alpha1_8.managedidentities_v1alpha1; } });
-var v1beta1_38 = __nccwpck_require__(38470);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_38.managedidentities_v1beta1; } });
-var v1_155 = __nccwpck_require__(43711);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_155.managedkafka_v1; } });
-var v1_156 = __nccwpck_require__(95752);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_156.manufacturers_v1; } });
+var v1beta1_37 = __nccwpck_require__(38470);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_37.managedidentities_v1beta1; } });
+var v1_154 = __nccwpck_require__(43711);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_154.managedkafka_v1; } });
+var v1_155 = __nccwpck_require__(95752);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_155.manufacturers_v1; } });
 var v1alpha_25 = __nccwpck_require__(66920);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1alpha_25.marketingplatformadmin_v1alpha; } });
 var v2_39 = __nccwpck_require__(17552);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v2_39.meet_v2; } });
-var v1_157 = __nccwpck_require__(2607);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_157.memcache_v1; } });
+var v1_156 = __nccwpck_require__(2607);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_156.memcache_v1; } });
 var v1beta2_10 = __nccwpck_require__(43719);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta2_10.memcache_v1beta2; } });
 var accounts_v1_1 = __nccwpck_require__(46383);
@@ -973625,8 +972008,8 @@ var quota_v1_1 = __nccwpck_require__(16867);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return quota_v1_1.merchantapi_quota_v1; } });
 var reports_v1_2 = __nccwpck_require__(75130);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return reports_v1_2.merchantapi_reports_v1; } });
-var v1_158 = __nccwpck_require__(95688);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_158.metastore_v1; } });
+var v1_157 = __nccwpck_require__(95688);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_157.metastore_v1; } });
 var v1alpha_26 = __nccwpck_require__(21318);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1alpha_26.metastore_v1alpha; } });
 var v1beta_28 = __nccwpck_require__(99650);
@@ -973637,72 +972020,72 @@ var v2alpha_3 = __nccwpck_require__(38681);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v2alpha_3.metastore_v2alpha; } });
 var v2beta_8 = __nccwpck_require__(21339);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v2beta_8.metastore_v2beta; } });
-var v1_159 = __nccwpck_require__(37713);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_159.migrationcenter_v1; } });
+var v1_158 = __nccwpck_require__(37713);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_158.migrationcenter_v1; } });
 var v1alpha1_9 = __nccwpck_require__(77782);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1alpha1_9.migrationcenter_v1alpha1; } });
-var v1_160 = __nccwpck_require__(67327);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_160.ml_v1; } });
-var v1_161 = __nccwpck_require__(58606);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_161.monitoring_v1; } });
+var v1_159 = __nccwpck_require__(67327);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_159.ml_v1; } });
+var v1_160 = __nccwpck_require__(58606);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_160.monitoring_v1; } });
 var v3_12 = __nccwpck_require__(86212);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v3_12.monitoring_v3; } });
-var v1_162 = __nccwpck_require__(65774);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_162.mybusinessaccountmanagement_v1; } });
-var v1_163 = __nccwpck_require__(18331);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_163.mybusinessbusinesscalls_v1; } });
-var v1_164 = __nccwpck_require__(56102);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_164.mybusinessbusinessinformation_v1; } });
+var v1_161 = __nccwpck_require__(65774);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_161.mybusinessaccountmanagement_v1; } });
+var v1_162 = __nccwpck_require__(18331);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_162.mybusinessbusinesscalls_v1; } });
+var v1_163 = __nccwpck_require__(56102);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_163.mybusinessbusinessinformation_v1; } });
 var v1alpha_27 = __nccwpck_require__(32304);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1alpha_27.mybusinessbusinessinformation_v1alpha; } });
-var v1_165 = __nccwpck_require__(938);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_165.mybusinesslodging_v1; } });
-var v1_166 = __nccwpck_require__(90630);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_166.mybusinessnotifications_v1; } });
-var v1_167 = __nccwpck_require__(55614);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_167.mybusinessplaceactions_v1; } });
-var v1_168 = __nccwpck_require__(38519);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_168.mybusinessqanda_v1; } });
-var v1_169 = __nccwpck_require__(95758);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_169.mybusinessverifications_v1; } });
-var v1_170 = __nccwpck_require__(43530);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_170.netapp_v1; } });
-var v1beta1_39 = __nccwpck_require__(9753);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_39.netapp_v1beta1; } });
-var v1_171 = __nccwpck_require__(97045);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_171.networkconnectivity_v1; } });
+var v1_164 = __nccwpck_require__(938);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_164.mybusinesslodging_v1; } });
+var v1_165 = __nccwpck_require__(90630);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_165.mybusinessnotifications_v1; } });
+var v1_166 = __nccwpck_require__(55614);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_166.mybusinessplaceactions_v1; } });
+var v1_167 = __nccwpck_require__(38519);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_167.mybusinessqanda_v1; } });
+var v1_168 = __nccwpck_require__(95758);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_168.mybusinessverifications_v1; } });
+var v1_169 = __nccwpck_require__(43530);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_169.netapp_v1; } });
+var v1beta1_38 = __nccwpck_require__(9753);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_38.netapp_v1beta1; } });
+var v1_170 = __nccwpck_require__(97045);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_170.networkconnectivity_v1; } });
 var v1alpha1_10 = __nccwpck_require__(91970);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1alpha1_10.networkconnectivity_v1alpha1; } });
-var v1_172 = __nccwpck_require__(34649);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_172.networkmanagement_v1; } });
-var v1beta1_40 = __nccwpck_require__(92364);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_40.networkmanagement_v1beta1; } });
-var v1_173 = __nccwpck_require__(60610);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_173.networksecurity_v1; } });
-var v1beta1_41 = __nccwpck_require__(66433);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_41.networksecurity_v1beta1; } });
-var v1_174 = __nccwpck_require__(98884);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_174.networkservices_v1; } });
-var v1beta1_42 = __nccwpck_require__(19539);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_42.networkservices_v1beta1; } });
-var v1_175 = __nccwpck_require__(86344);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_175.notebooks_v1; } });
+var v1_171 = __nccwpck_require__(34649);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_171.networkmanagement_v1; } });
+var v1beta1_39 = __nccwpck_require__(92364);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_39.networkmanagement_v1beta1; } });
+var v1_172 = __nccwpck_require__(60610);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_172.networksecurity_v1; } });
+var v1beta1_40 = __nccwpck_require__(66433);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_40.networksecurity_v1beta1; } });
+var v1_173 = __nccwpck_require__(98884);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_173.networkservices_v1; } });
+var v1beta1_41 = __nccwpck_require__(19539);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_41.networkservices_v1beta1; } });
+var v1_174 = __nccwpck_require__(86344);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_174.notebooks_v1; } });
 var v2_41 = __nccwpck_require__(5089);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v2_41.notebooks_v2; } });
 var v2_42 = __nccwpck_require__(41948);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v2_42.oauth2_v2; } });
-var v1_176 = __nccwpck_require__(90665);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_176.observability_v1; } });
-var v1_177 = __nccwpck_require__(70231);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_177.ondemandscanning_v1; } });
-var v1beta1_43 = __nccwpck_require__(63570);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_43.ondemandscanning_v1beta1; } });
-var v1_178 = __nccwpck_require__(61845);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_178.oracledatabase_v1; } });
+var v1_175 = __nccwpck_require__(90665);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_175.observability_v1; } });
+var v1_176 = __nccwpck_require__(70231);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_176.ondemandscanning_v1; } });
+var v1beta1_42 = __nccwpck_require__(63570);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_42.ondemandscanning_v1beta1; } });
+var v1_177 = __nccwpck_require__(61845);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_177.oracledatabase_v1; } });
 var v2_43 = __nccwpck_require__(33703);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v2_43.orgpolicy_v2; } });
-var v1_179 = __nccwpck_require__(25844);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_179.osconfig_v1; } });
+var v1_178 = __nccwpck_require__(25844);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_178.osconfig_v1; } });
 var v1alpha_28 = __nccwpck_require__(22946);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1alpha_28.osconfig_v1alpha; } });
 var v1beta_29 = __nccwpck_require__(89934);
@@ -973711,250 +972094,250 @@ var v2_44 = __nccwpck_require__(40317);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v2_44.osconfig_v2; } });
 var v2beta_9 = __nccwpck_require__(4087);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v2beta_9.osconfig_v2beta; } });
-var v1_180 = __nccwpck_require__(6175);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_180.oslogin_v1; } });
+var v1_179 = __nccwpck_require__(6175);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_179.oslogin_v1; } });
 var v1alpha_29 = __nccwpck_require__(89675);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1alpha_29.oslogin_v1alpha; } });
 var v1beta_30 = __nccwpck_require__(53749);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta_30.oslogin_v1beta; } });
 var v5_3 = __nccwpck_require__(7941);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v5_3.pagespeedonline_v5; } });
-var v1_181 = __nccwpck_require__(56010);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_181.parallelstore_v1; } });
+var v1_180 = __nccwpck_require__(56010);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_180.parallelstore_v1; } });
 var v1beta_31 = __nccwpck_require__(83368);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta_31.parallelstore_v1beta; } });
-var v1_182 = __nccwpck_require__(23030);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_182.parametermanager_v1; } });
-var v1_183 = __nccwpck_require__(44116);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_183.paymentsresellersubscription_v1; } });
-var v1_184 = __nccwpck_require__(45649);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_184.people_v1; } });
-var v1_185 = __nccwpck_require__(56332);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_185.places_v1; } });
+var v1_181 = __nccwpck_require__(23030);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_181.parametermanager_v1; } });
+var v1_182 = __nccwpck_require__(44116);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_182.paymentsresellersubscription_v1; } });
+var v1_183 = __nccwpck_require__(45649);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_183.people_v1; } });
+var v1_184 = __nccwpck_require__(56332);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_184.places_v1; } });
 var v3_13 = __nccwpck_require__(15882);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v3_13.playablelocations_v3; } });
-var v1_186 = __nccwpck_require__(37618);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_186.playcustomapp_v1; } });
+var v1_185 = __nccwpck_require__(37618);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_185.playcustomapp_v1; } });
 var v1alpha1_11 = __nccwpck_require__(86893);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1alpha1_11.playdeveloperreporting_v1alpha1; } });
-var v1beta1_44 = __nccwpck_require__(18473);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_44.playdeveloperreporting_v1beta1; } });
+var v1beta1_43 = __nccwpck_require__(18473);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_43.playdeveloperreporting_v1beta1; } });
 var v1alpha1_12 = __nccwpck_require__(54462);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1alpha1_12.playgrouping_v1alpha1; } });
-var v1_187 = __nccwpck_require__(86069);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_187.playintegrity_v1; } });
-var v1_188 = __nccwpck_require__(52964);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_188.plus_v1; } });
-var v1_189 = __nccwpck_require__(62864);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_189.policyanalyzer_v1; } });
-var v1beta1_45 = __nccwpck_require__(29335);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_45.policyanalyzer_v1beta1; } });
-var v1_190 = __nccwpck_require__(28390);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_190.policysimulator_v1; } });
+var v1_186 = __nccwpck_require__(86069);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_186.playintegrity_v1; } });
+var v1_187 = __nccwpck_require__(52964);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_187.plus_v1; } });
+var v1_188 = __nccwpck_require__(62864);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_188.policyanalyzer_v1; } });
+var v1beta1_44 = __nccwpck_require__(29335);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_44.policyanalyzer_v1beta1; } });
+var v1_189 = __nccwpck_require__(28390);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_189.policysimulator_v1; } });
 var v1alpha_30 = __nccwpck_require__(39888);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1alpha_30.policysimulator_v1alpha; } });
 var v1beta_32 = __nccwpck_require__(30740);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta_32.policysimulator_v1beta; } });
-var v1beta1_46 = __nccwpck_require__(53661);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_46.policysimulator_v1beta1; } });
-var v1_191 = __nccwpck_require__(87765);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_191.policytroubleshooter_v1; } });
+var v1beta1_45 = __nccwpck_require__(53661);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_45.policysimulator_v1beta1; } });
+var v1_190 = __nccwpck_require__(87765);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_190.policytroubleshooter_v1; } });
 var v1beta_33 = __nccwpck_require__(34927);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta_33.policytroubleshooter_v1beta; } });
 var v3_14 = __nccwpck_require__(29747);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v3_14.policytroubleshooter_v3; } });
 var v3beta_1 = __nccwpck_require__(98121);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v3beta_1.policytroubleshooter_v3beta; } });
-var v1_192 = __nccwpck_require__(90098);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_192.pollen_v1; } });
-var v1_193 = __nccwpck_require__(47406);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_193.poly_v1; } });
-var v1_194 = __nccwpck_require__(61047);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_194.privateca_v1; } });
-var v1beta1_47 = __nccwpck_require__(83250);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_47.privateca_v1beta1; } });
+var v1_191 = __nccwpck_require__(90098);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_191.pollen_v1; } });
+var v1_192 = __nccwpck_require__(47406);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_192.poly_v1; } });
+var v1_193 = __nccwpck_require__(61047);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_193.privateca_v1; } });
+var v1beta1_46 = __nccwpck_require__(83250);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_46.privateca_v1beta1; } });
 var v1alpha1_13 = __nccwpck_require__(25207);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1alpha1_13.prod_tt_sasportal_v1alpha1; } });
-var v1_195 = __nccwpck_require__(33275);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_195.publicca_v1; } });
+var v1_194 = __nccwpck_require__(33275);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_194.publicca_v1; } });
 var v1alpha1_14 = __nccwpck_require__(7144);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1alpha1_14.publicca_v1alpha1; } });
-var v1beta1_48 = __nccwpck_require__(34094);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_48.publicca_v1beta1; } });
-var v1_196 = __nccwpck_require__(95945);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_196.pubsub_v1; } });
+var v1beta1_47 = __nccwpck_require__(34094);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_47.publicca_v1beta1; } });
+var v1_195 = __nccwpck_require__(95945);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_195.pubsub_v1; } });
 var v1beta1a_1 = __nccwpck_require__(97765);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1a_1.pubsub_v1beta1a; } });
 var v1beta2_11 = __nccwpck_require__(69445);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta2_11.pubsub_v1beta2; } });
-var v1_197 = __nccwpck_require__(59573);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_197.pubsublite_v1; } });
-var v1_198 = __nccwpck_require__(98228);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_198.rapidmigrationassessment_v1; } });
-var v1_199 = __nccwpck_require__(95448);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_199.readerrevenuesubscriptionlinking_v1; } });
-var v1_200 = __nccwpck_require__(17790);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_200.realtimebidding_v1; } });
+var v1_196 = __nccwpck_require__(59573);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_196.pubsublite_v1; } });
+var v1_197 = __nccwpck_require__(98228);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_197.rapidmigrationassessment_v1; } });
+var v1_198 = __nccwpck_require__(95448);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_198.readerrevenuesubscriptionlinking_v1; } });
+var v1_199 = __nccwpck_require__(17790);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_199.realtimebidding_v1; } });
 var v1alpha_31 = __nccwpck_require__(75896);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1alpha_31.realtimebidding_v1alpha; } });
-var v1_201 = __nccwpck_require__(23856);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_201.recaptchaenterprise_v1; } });
-var v1beta1_49 = __nccwpck_require__(85338);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_49.recommendationengine_v1beta1; } });
-var v1_202 = __nccwpck_require__(80617);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_202.recommender_v1; } });
-var v1beta1_50 = __nccwpck_require__(17404);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_50.recommender_v1beta1; } });
-var v1_203 = __nccwpck_require__(85623);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_203.redis_v1; } });
-var v1beta1_51 = __nccwpck_require__(60882);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_51.redis_v1beta1; } });
-var v1_204 = __nccwpck_require__(41872);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_204.remotebuildexecution_v1; } });
+var v1_200 = __nccwpck_require__(23856);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_200.recaptchaenterprise_v1; } });
+var v1beta1_48 = __nccwpck_require__(85338);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_48.recommendationengine_v1beta1; } });
+var v1_201 = __nccwpck_require__(80617);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_201.recommender_v1; } });
+var v1beta1_49 = __nccwpck_require__(17404);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_49.recommender_v1beta1; } });
+var v1_202 = __nccwpck_require__(85623);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_202.redis_v1; } });
+var v1beta1_50 = __nccwpck_require__(60882);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_50.redis_v1beta1; } });
+var v1_203 = __nccwpck_require__(41872);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_203.remotebuildexecution_v1; } });
 var v1alpha_32 = __nccwpck_require__(6814);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1alpha_32.remotebuildexecution_v1alpha; } });
 var v2_45 = __nccwpck_require__(92233);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v2_45.remotebuildexecution_v2; } });
-var v1_205 = __nccwpck_require__(7669);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_205.reseller_v1; } });
-var v1_206 = __nccwpck_require__(27355);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_206.resourcesettings_v1; } });
+var v1_204 = __nccwpck_require__(7669);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_204.reseller_v1; } });
+var v1_205 = __nccwpck_require__(27355);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_205.resourcesettings_v1; } });
 var v2_46 = __nccwpck_require__(83180);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v2_46.retail_v2; } });
 var v2alpha_4 = __nccwpck_require__(95530);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v2alpha_4.retail_v2alpha; } });
 var v2beta_10 = __nccwpck_require__(78790);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v2beta_10.retail_v2beta; } });
-var v1_207 = __nccwpck_require__(34077);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_207.run_v1; } });
+var v1_206 = __nccwpck_require__(34077);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_206.run_v1; } });
 var v1alpha1_15 = __nccwpck_require__(5706);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1alpha1_15.run_v1alpha1; } });
-var v1beta1_52 = __nccwpck_require__(66424);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_52.run_v1beta1; } });
+var v1beta1_51 = __nccwpck_require__(66424);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_51.run_v1beta1; } });
 var v2_47 = __nccwpck_require__(5876);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v2_47.run_v2; } });
-var v1_208 = __nccwpck_require__(25096);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_208.runtimeconfig_v1; } });
-var v1beta1_53 = __nccwpck_require__(77919);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_53.runtimeconfig_v1beta1; } });
-var v1_209 = __nccwpck_require__(91512);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_209.saasservicemgmt_v1; } });
-var v1beta1_54 = __nccwpck_require__(91695);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_54.saasservicemgmt_v1beta1; } });
+var v1_207 = __nccwpck_require__(25096);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_207.runtimeconfig_v1; } });
+var v1beta1_52 = __nccwpck_require__(77919);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_52.runtimeconfig_v1beta1; } });
+var v1_208 = __nccwpck_require__(91512);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_208.saasservicemgmt_v1; } });
+var v1beta1_53 = __nccwpck_require__(91695);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_53.saasservicemgmt_v1beta1; } });
 var v4_5 = __nccwpck_require__(5647);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v4_5.safebrowsing_v4; } });
 var v5_4 = __nccwpck_require__(71288);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v5_4.safebrowsing_v5; } });
 var v1alpha1_16 = __nccwpck_require__(87892);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1alpha1_16.sasportal_v1alpha1; } });
-var v1_210 = __nccwpck_require__(46893);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_210.script_v1; } });
+var v1_209 = __nccwpck_require__(46893);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_209.script_v1; } });
 var v0_1 = __nccwpck_require__(13824);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v0_1.searchads360_v0; } });
 var v23_1 = __nccwpck_require__(53145);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v23_1.searchads360_v23; } });
-var v1_211 = __nccwpck_require__(88673);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_211.searchconsole_v1; } });
-var v1_212 = __nccwpck_require__(45219);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_212.secretmanager_v1; } });
-var v1beta1_55 = __nccwpck_require__(84550);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_55.secretmanager_v1beta1; } });
+var v1_210 = __nccwpck_require__(88673);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_210.searchconsole_v1; } });
+var v1_211 = __nccwpck_require__(45219);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_211.secretmanager_v1; } });
+var v1beta1_54 = __nccwpck_require__(84550);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_54.secretmanager_v1beta1; } });
 var v1beta2_12 = __nccwpck_require__(6307);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta2_12.secretmanager_v1beta2; } });
-var v1_213 = __nccwpck_require__(19327);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_213.securesourcemanager_v1; } });
-var v1_214 = __nccwpck_require__(3489);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_214.securitycenter_v1; } });
-var v1beta1_56 = __nccwpck_require__(996);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_56.securitycenter_v1beta1; } });
+var v1_212 = __nccwpck_require__(19327);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_212.securesourcemanager_v1; } });
+var v1_213 = __nccwpck_require__(3489);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_213.securitycenter_v1; } });
+var v1beta1_55 = __nccwpck_require__(996);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_55.securitycenter_v1beta1; } });
 var v1beta2_13 = __nccwpck_require__(9229);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta2_13.securitycenter_v1beta2; } });
 var v1p1alpha1_1 = __nccwpck_require__(94165);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1p1alpha1_1.securitycenter_v1p1alpha1; } });
 var v1p1beta1_2 = __nccwpck_require__(38049);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1p1beta1_2.securitycenter_v1p1beta1; } });
-var v1_215 = __nccwpck_require__(37072);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_215.securityposture_v1; } });
-var v1_216 = __nccwpck_require__(68698);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_216.serviceconsumermanagement_v1; } });
-var v1beta1_57 = __nccwpck_require__(1161);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_57.serviceconsumermanagement_v1beta1; } });
-var v1_217 = __nccwpck_require__(58664);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_217.servicecontrol_v1; } });
+var v1_214 = __nccwpck_require__(37072);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_214.securityposture_v1; } });
+var v1_215 = __nccwpck_require__(68698);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_215.serviceconsumermanagement_v1; } });
+var v1beta1_56 = __nccwpck_require__(1161);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_56.serviceconsumermanagement_v1beta1; } });
+var v1_216 = __nccwpck_require__(58664);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_216.servicecontrol_v1; } });
 var v2_48 = __nccwpck_require__(77409);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v2_48.servicecontrol_v2; } });
-var v1_218 = __nccwpck_require__(38726);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_218.servicedirectory_v1; } });
-var v1beta1_58 = __nccwpck_require__(45501);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_58.servicedirectory_v1beta1; } });
-var v1_219 = __nccwpck_require__(91846);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_219.servicemanagement_v1; } });
-var v1_220 = __nccwpck_require__(75769);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_220.servicenetworking_v1; } });
+var v1_217 = __nccwpck_require__(38726);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_217.servicedirectory_v1; } });
+var v1beta1_57 = __nccwpck_require__(45501);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_57.servicedirectory_v1beta1; } });
+var v1_218 = __nccwpck_require__(91846);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_218.servicemanagement_v1; } });
+var v1_219 = __nccwpck_require__(75769);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_219.servicenetworking_v1; } });
 var v1beta_34 = __nccwpck_require__(4883);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta_34.servicenetworking_v1beta; } });
-var v1_221 = __nccwpck_require__(76290);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_221.serviceusage_v1; } });
-var v1beta1_59 = __nccwpck_require__(8257);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_59.serviceusage_v1beta1; } });
+var v1_220 = __nccwpck_require__(76290);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_220.serviceusage_v1; } });
+var v1beta1_58 = __nccwpck_require__(8257);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_58.serviceusage_v1beta1; } });
 var v4_6 = __nccwpck_require__(65155);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v4_6.sheets_v4; } });
-var v1_222 = __nccwpck_require__(31808);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_222.siteVerification_v1; } });
-var v1_223 = __nccwpck_require__(48742);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_223.slides_v1; } });
-var v1_224 = __nccwpck_require__(19206);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_224.smartdevicemanagement_v1; } });
-var v1_225 = __nccwpck_require__(18089);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_225.solar_v1; } });
-var v1_226 = __nccwpck_require__(39);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_226.sourcerepo_v1; } });
-var v1_227 = __nccwpck_require__(58913);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_227.spanner_v1; } });
-var v1_228 = __nccwpck_require__(49854);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_228.speech_v1; } });
+var v1_221 = __nccwpck_require__(31808);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_221.siteVerification_v1; } });
+var v1_222 = __nccwpck_require__(48742);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_222.slides_v1; } });
+var v1_223 = __nccwpck_require__(19206);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_223.smartdevicemanagement_v1; } });
+var v1_224 = __nccwpck_require__(18089);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_224.solar_v1; } });
+var v1_225 = __nccwpck_require__(39);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_225.sourcerepo_v1; } });
+var v1_226 = __nccwpck_require__(58913);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_226.spanner_v1; } });
+var v1_227 = __nccwpck_require__(49854);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_227.speech_v1; } });
 var v1p1beta1_3 = __nccwpck_require__(68240);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1p1beta1_3.speech_v1p1beta1; } });
 var v2beta1_6 = __nccwpck_require__(92078);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v2beta1_6.speech_v2beta1; } });
 var v1beta4_1 = __nccwpck_require__(17314);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta4_1.sql_v1beta4; } });
-var v1_229 = __nccwpck_require__(22865);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_229.sqladmin_v1; } });
+var v1_228 = __nccwpck_require__(22865);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_228.sqladmin_v1; } });
 var v1beta4_2 = __nccwpck_require__(96959);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta4_2.sqladmin_v1beta4; } });
-var v1_230 = __nccwpck_require__(98601);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_230.storage_v1; } });
+var v1_229 = __nccwpck_require__(98601);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_229.storage_v1; } });
 var v1beta2_14 = __nccwpck_require__(31941);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta2_14.storage_v1beta2; } });
-var v1_231 = __nccwpck_require__(37231);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_231.storagebatchoperations_v1; } });
-var v1_232 = __nccwpck_require__(31580);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_232.storagetransfer_v1; } });
-var v1_233 = __nccwpck_require__(53657);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_233.streetviewpublish_v1; } });
-var v1_234 = __nccwpck_require__(56090);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_234.sts_v1; } });
+var v1_230 = __nccwpck_require__(37231);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_230.storagebatchoperations_v1; } });
+var v1_231 = __nccwpck_require__(31580);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_231.storagetransfer_v1; } });
+var v1_232 = __nccwpck_require__(53657);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_232.streetviewpublish_v1; } });
+var v1_233 = __nccwpck_require__(56090);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_233.sts_v1; } });
 var v1beta_35 = __nccwpck_require__(1048);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta_35.sts_v1beta; } });
-var v1_235 = __nccwpck_require__(27285);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_235.tagmanager_v1; } });
+var v1_234 = __nccwpck_require__(27285);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_234.tagmanager_v1; } });
 var v2_49 = __nccwpck_require__(69004);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v2_49.tagmanager_v2; } });
-var v1_236 = __nccwpck_require__(90188);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_236.tasks_v1; } });
-var v1_237 = __nccwpck_require__(58898);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_237.testing_v1; } });
-var v1_238 = __nccwpck_require__(43228);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_238.texttospeech_v1; } });
-var v1beta1_60 = __nccwpck_require__(31259);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_60.texttospeech_v1beta1; } });
+var v1_235 = __nccwpck_require__(90188);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_235.tasks_v1; } });
+var v1_236 = __nccwpck_require__(58898);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_236.testing_v1; } });
+var v1_237 = __nccwpck_require__(43228);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_237.texttospeech_v1; } });
+var v1beta1_59 = __nccwpck_require__(31259);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_59.texttospeech_v1beta1; } });
 var v1beta_36 = __nccwpck_require__(11651);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta_36.threatintelligence_v1beta; } });
 var v1beta3_3 = __nccwpck_require__(57923);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta3_3.toolresults_v1beta3; } });
-var v1_239 = __nccwpck_require__(49383);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_239.tpu_v1; } });
+var v1_238 = __nccwpck_require__(49383);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_238.tpu_v1; } });
 var v1alpha1_17 = __nccwpck_require__(38044);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1alpha1_17.tpu_v1alpha1; } });
 var v2_50 = __nccwpck_require__(22362);
@@ -973965,30 +972348,30 @@ var v2_51 = __nccwpck_require__(83408);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v2_51.trafficdirector_v2; } });
 var v3_15 = __nccwpck_require__(40807);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v3_15.trafficdirector_v3; } });
-var v1_240 = __nccwpck_require__(57537);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_240.transcoder_v1; } });
-var v1beta1_61 = __nccwpck_require__(81380);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_61.transcoder_v1beta1; } });
+var v1_239 = __nccwpck_require__(57537);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_239.transcoder_v1; } });
+var v1beta1_60 = __nccwpck_require__(81380);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_60.transcoder_v1beta1; } });
 var v2_52 = __nccwpck_require__(90253);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v2_52.translate_v2; } });
 var v3_16 = __nccwpck_require__(80078);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v3_16.translate_v3; } });
 var v3beta1_2 = __nccwpck_require__(67925);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v3beta1_2.translate_v3beta1; } });
-var v1_241 = __nccwpck_require__(95579);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_241.travelimpactmodel_v1; } });
-var v1_242 = __nccwpck_require__(19526);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_242.vault_v1; } });
-var v1_243 = __nccwpck_require__(57465);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_243.vectortile_v1; } });
-var v1_244 = __nccwpck_require__(33330);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_244.verifiedaccess_v1; } });
+var v1_240 = __nccwpck_require__(95579);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_240.travelimpactmodel_v1; } });
+var v1_241 = __nccwpck_require__(19526);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_241.vault_v1; } });
+var v1_242 = __nccwpck_require__(57465);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_242.vectortile_v1; } });
+var v1_243 = __nccwpck_require__(33330);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_243.verifiedaccess_v1; } });
 var v2_53 = __nccwpck_require__(40127);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v2_53.verifiedaccess_v2; } });
-var v1_245 = __nccwpck_require__(78840);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_245.versionhistory_v1; } });
-var v1_246 = __nccwpck_require__(4298);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_246.videointelligence_v1; } });
+var v1_244 = __nccwpck_require__(78840);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_244.versionhistory_v1; } });
+var v1_245 = __nccwpck_require__(4298);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_245.videointelligence_v1; } });
 var v1beta2_15 = __nccwpck_require__(54880);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta2_15.videointelligence_v1beta2; } });
 var v1p1beta1_4 = __nccwpck_require__(61764);
@@ -973997,62 +972380,62 @@ var v1p2beta1_1 = __nccwpck_require__(38975);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1p2beta1_1.videointelligence_v1p2beta1; } });
 var v1p3beta1_1 = __nccwpck_require__(64586);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1p3beta1_1.videointelligence_v1p3beta1; } });
-var v1_247 = __nccwpck_require__(99688);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_247.vision_v1; } });
+var v1_246 = __nccwpck_require__(99688);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_246.vision_v1; } });
 var v1p1beta1_5 = __nccwpck_require__(90546);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1p1beta1_5.vision_v1p1beta1; } });
 var v1p2beta1_2 = __nccwpck_require__(8633);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1p2beta1_2.vision_v1p2beta1; } });
-var v1_248 = __nccwpck_require__(94547);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_248.vmmigration_v1; } });
+var v1_247 = __nccwpck_require__(94547);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_247.vmmigration_v1; } });
 var v1alpha1_18 = __nccwpck_require__(72275);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1alpha1_18.vmmigration_v1alpha1; } });
-var v1_249 = __nccwpck_require__(98638);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_249.vmwareengine_v1; } });
-var v1_250 = __nccwpck_require__(91261);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_250.vpcaccess_v1; } });
-var v1beta1_62 = __nccwpck_require__(79032);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_62.vpcaccess_v1beta1; } });
-var v1_251 = __nccwpck_require__(15803);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_251.walletobjects_v1; } });
-var v1_252 = __nccwpck_require__(25161);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_252.webcontentpublisher_v1; } });
-var v1_253 = __nccwpck_require__(18076);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_253.webfonts_v1; } });
+var v1_248 = __nccwpck_require__(98638);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_248.vmwareengine_v1; } });
+var v1_249 = __nccwpck_require__(91261);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_249.vpcaccess_v1; } });
+var v1beta1_61 = __nccwpck_require__(79032);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta1_61.vpcaccess_v1beta1; } });
+var v1_250 = __nccwpck_require__(15803);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_250.walletobjects_v1; } });
+var v1_251 = __nccwpck_require__(25161);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_251.webcontentpublisher_v1; } });
+var v1_252 = __nccwpck_require__(18076);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_252.webfonts_v1; } });
 var v3_17 = __nccwpck_require__(30913);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v3_17.webmasters_v3; } });
-var v1_254 = __nccwpck_require__(83433);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_254.webrisk_v1; } });
-var v1_255 = __nccwpck_require__(93670);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_255.websecurityscanner_v1; } });
+var v1_253 = __nccwpck_require__(83433);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_253.webrisk_v1; } });
+var v1_254 = __nccwpck_require__(93670);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_254.websecurityscanner_v1; } });
 var v1alpha_33 = __nccwpck_require__(58576);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1alpha_33.websecurityscanner_v1alpha; } });
 var v1beta_37 = __nccwpck_require__(35796);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta_37.websecurityscanner_v1beta; } });
-var v1_256 = __nccwpck_require__(29118);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_256.workflowexecutions_v1; } });
+var v1_255 = __nccwpck_require__(29118);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_255.workflowexecutions_v1; } });
 var v1beta_38 = __nccwpck_require__(10668);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta_38.workflowexecutions_v1beta; } });
-var v1_257 = __nccwpck_require__(77040);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_257.workflows_v1; } });
+var v1_256 = __nccwpck_require__(77040);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_256.workflows_v1; } });
 var v1beta_39 = __nccwpck_require__(65386);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta_39.workflows_v1beta; } });
-var v1_258 = __nccwpck_require__(1082);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_258.workloadmanager_v1; } });
-var v1_259 = __nccwpck_require__(14378);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_259.workspaceevents_v1; } });
-var v1_260 = __nccwpck_require__(85948);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_260.workstations_v1; } });
+var v1_257 = __nccwpck_require__(1082);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_257.workloadmanager_v1; } });
+var v1_258 = __nccwpck_require__(14378);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_258.workspaceevents_v1; } });
+var v1_259 = __nccwpck_require__(85948);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_259.workstations_v1; } });
 var v1beta_40 = __nccwpck_require__(50806);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v1beta_40.workstations_v1beta; } });
 var v3_18 = __nccwpck_require__(95951);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v3_18.youtube_v3; } });
-var v1_261 = __nccwpck_require__(40537);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_261.youtubeAnalytics_v1; } });
+var v1_260 = __nccwpck_require__(40537);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_260.youtubeAnalytics_v1; } });
 var v2_54 = __nccwpck_require__(29536);
 __webpack_unused_export__ = ({ enumerable: true, get: function () { return v2_54.youtubeAnalytics_v2; } });
-var v1_262 = __nccwpck_require__(45855);
-__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_262.youtubereporting_v1; } });
+var v1_261 = __nccwpck_require__(45855);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return v1_261.youtubereporting_v1; } });
 //# sourceMappingURL=index.js.map
 
 /***/ }),

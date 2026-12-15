@@ -1,9 +1,9 @@
-export const id = 669;
-export const ids = [669];
-export const modules = {
+export const __webpack_esm_id__ = 669;
+export const __webpack_esm_ids__ = [669];
+export const __webpack_esm_modules__ = {
 
-/***/ 15183:
-/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
+/***/ 15183
+(__unused_webpack_module, exports, __webpack_require__) {
 
 
 var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
@@ -72,10 +72,10 @@ function req(url, opts = {}) {
 exports.req = req;
 //# sourceMappingURL=helpers.js.map
 
-/***/ }),
+/***/ },
 
-/***/ 98894:
-/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
+/***/ 98894
+(__unused_webpack_module, exports, __webpack_require__) {
 
 
 var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
@@ -256,10 +256,10 @@ class Agent extends http.Agent {
 exports.Agent = Agent;
 //# sourceMappingURL=index.js.map
 
-/***/ }),
+/***/ },
 
-/***/ 6110:
-/***/ ((module, exports, __webpack_require__) => {
+/***/ 6110
+(module, exports, __webpack_require__) {
 
 /* eslint-env browser */
 
@@ -535,10 +535,10 @@ formatters.j = function (v) {
 };
 
 
-/***/ }),
+/***/ },
 
-/***/ 40897:
-/***/ ((module, __unused_webpack_exports, __webpack_require__) => {
+/***/ 40897
+(module, __unused_webpack_exports, __webpack_require__) {
 
 
 /**
@@ -834,10 +834,10 @@ function setup(env) {
 module.exports = setup;
 
 
-/***/ }),
+/***/ },
 
-/***/ 2830:
-/***/ ((module, __unused_webpack_exports, __webpack_require__) => {
+/***/ 2830
+(module, __unused_webpack_exports, __webpack_require__) {
 
 /**
  * Detect Electron renderer / nwjs process, which is node, but we should
@@ -851,10 +851,10 @@ if (typeof process === 'undefined' || process.type === 'renderer' || process.bro
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 95108:
-/***/ ((module, exports, __webpack_require__) => {
+/***/ 95108
+(module, exports, __webpack_require__) {
 
 /**
  * Module dependencies.
@@ -1121,10 +1121,10 @@ formatters.O = function (v) {
 };
 
 
-/***/ }),
+/***/ },
 
-/***/ 3669:
-/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
+/***/ 3669
+(__unused_webpack_module, exports, __webpack_require__) {
 
 
 var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
@@ -1307,10 +1307,10 @@ function omit(obj, ...keys) {
 }
 //# sourceMappingURL=index.js.map
 
-/***/ }),
+/***/ },
 
-/***/ 37943:
-/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
+/***/ 37943
+(__unused_webpack_module, exports, __webpack_require__) {
 
 
 var __importDefault = (this && this.__importDefault) || function (mod) {
@@ -1414,10 +1414,10 @@ function parseProxyResponse(socket) {
 exports.parseProxyResponse = parseProxyResponse;
 //# sourceMappingURL=parse-proxy-response.js.map
 
-/***/ }),
+/***/ },
 
-/***/ 70744:
-/***/ ((module) => {
+/***/ 70744
+(module) {
 
 /**
  * Helpers.
@@ -1583,14 +1583,14 @@ function plural(ms, msAbs, n, name) {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 60075:
-/***/ ((module) => {
+/***/ 60075
+(module) {
 
 module.exports = eval("require")("supports-color");
 
 
-/***/ })
+/***/ }
 
 };
